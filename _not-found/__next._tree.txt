@@ -1,4 +1,4 @@
 :HL["/paper-daily-site/_next/static/chunks/0xvx~vzhpiksn.css","style"]
 :HL["/paper-daily-site/_next/static/chunks/0ruqwau0wnt85.css","style"]
 :HL["/paper-daily-site/_next/static/chunks/0m-dpwg_irf_1.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"KfH_SXtd9HwRXvAH7O0x9"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"NixmPmFpou9sQnw7dxO8I"}
