@@ -1,1 +1,0 @@
-(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,8857755,t=>{"use strict";var l=t.i(7843476);t.s(["AtlasShell",0,function({children:t}){return(0,l.jsx)("div",{className:"atlas-shell","data-atlas-shell":!0,children:(0,l.jsx)("main",{id:"atlas-content",tabIndex:-1,children:t})})}])}]);
