@@ -1,0 +1,266 @@
+{
+  "intervalHours": 12,
+  "events": [],
+  "checks": [
+    {
+      "id": "qwen-source-756563a414",
+      "family": "qwen",
+      "url": "https://qwen.ai/blog?id=qwen4-max",
+      "checkedAt": "2026-12-07T14:39:59.206793+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "deepseek-source-802b1a68e3",
+      "family": "deepseek",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/resolve/main/DeepSeek_V41_Tech_Report.pdf",
+      "checkedAt": "2026-12-07T14:39:59.206793+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "deepseek-source-8eb12065b9",
+      "family": "deepseek",
+      "url": "https://api-docs.deepseek.com/quick_start/pricing",
+      "checkedAt": "2026-12-07T14:39:59.206793+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "kimi-source-888768b21d",
+      "family": "kimi",
+      "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro/raw/main/README.md",
+      "checkedAt": "2026-12-07T14:39:59.206793+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "glm-source-57aa63cea2",
+      "family": "glm",
+      "url": "https://huggingface.co/zai-org/GLM-5.3/raw/main/README.md",
+      "checkedAt": "2026-12-07T14:39:59.206793+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "glm-source-1988761466",
+      "family": "glm",
+      "url": "https://z.ai/blog/glm-5.3",
+      "checkedAt": "2026-12-07T14:39:59.206793+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "minimax-source-f788f048a7",
+      "family": "minimax",
+      "url": "https://raw.githubusercontent.com/MiniMax-AI/MiniMax-M4/main/docs/MiniMax_M4_Technical_Report.pdf",
+      "checkedAt": "2026-12-07T14:39:59.206793+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "minimax-source-80cba603e0",
+      "family": "minimax",
+      "url": "https://www.minimax.io/blog/m4",
+      "checkedAt": "2026-12-07T14:39:59.206793+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "seed-source-3dca707bb3",
+      "family": "seed",
+      "url": "https://seed.bytedance.com/en/blog/seed2-1-officially-released-advancing-ai-productivity",
+      "checkedAt": "2026-12-07T14:39:59.206793+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "openai-source-8f6af8c44a",
+      "family": "openai",
+      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+      "checkedAt": "2026-12-07T14:39:59.206793+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "claude-source-a989f15820",
+      "family": "claude",
+      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "checkedAt": "2026-12-07T14:39:59.206793+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "gemini-source-6825ae5281",
+      "family": "gemini",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
+      "checkedAt": "2026-12-07T14:39:59.206793+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "gemini-source-be0aed2f51",
+      "family": "gemini",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
+      "checkedAt": "2026-12-07T14:39:59.206793+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "grok-source-39b901174b",
+      "family": "grok",
+      "url": "https://x.ai/news/grok-4-7",
+      "checkedAt": "2026-12-07T14:39:59.206793+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "grok-source-2b950d5a74",
+      "family": "grok",
+      "url": "https://docs.x.ai/developers/release-notes",
+      "checkedAt": "2026-12-07T14:39:59.206793+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "hunyuan-source-18dbb86eee",
+      "family": "hunyuan",
+      "url": "https://huggingface.co/tencent/Hy4/raw/main/README.md",
+      "checkedAt": "2026-12-07T14:39:59.206793+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "ernie-source-8c9643fa13",
+      "family": "ernie",
+      "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview/raw/main/README.md",
+      "checkedAt": "2026-12-07T14:39:59.206793+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "mistral-source-593d922e13",
+      "family": "mistral",
+      "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/raw/main/README.md",
+      "checkedAt": "2026-12-07T14:39:59.206793+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "llama-source-8ee05e9507",
+      "family": "llama",
+      "url": "https://raw.githubusercontent.com/meta-llama/llama-models/main/models/llama4/MODEL_CARD.md",
+      "checkedAt": "2026-12-07T14:39:59.206793+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "aa",
+      "family": "aa",
+      "url": "https://artificialanalysis.ai/leaderboards/models",
+      "checkedAt": "2026-12-07T14:42:52.745225+08:00",
+      "status": "error"
+    },
+    {
+      "id": "openai-directory-feed",
+      "family": "openai",
+      "url": "https://openai.com/news/rss.xml",
+      "checkedAt": "2026-12-07T14:39:59.206793+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "claude-directory-index",
+      "family": "claude",
+      "url": "https://www.anthropic.com/news",
+      "checkedAt": "2026-12-07T14:39:59.206793+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "gemini-directory-feed",
+      "family": "gemini",
+      "url": "https://blog.google/technology/ai/rss/",
+      "checkedAt": "2026-12-07T14:39:59.206793+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "qwen-directory-qwen",
+      "family": "qwen",
+      "url": "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US",
+      "checkedAt": "2026-12-07T14:39:59.206793+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "deepseek-directory-hf",
+      "family": "deepseek",
+      "url": "https://huggingface.co/api/models?author=deepseek-ai&sort=createdAt&direction=-1&limit=30",
+      "checkedAt": "2026-12-07T14:39:59.206793+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "kimi-directory-index",
+      "family": "kimi",
+      "url": "https://www.kimi.com/blog",
+      "checkedAt": "2026-12-07T14:39:59.206793+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "glm-directory-hf",
+      "family": "glm",
+      "url": "https://huggingface.co/api/models?author=zai-org&sort=createdAt&direction=-1&limit=30",
+      "checkedAt": "2026-12-07T14:39:59.206793+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "minimax-directory-index",
+      "family": "minimax",
+      "url": "https://www.minimax.io/blog",
+      "checkedAt": "2026-12-07T14:39:59.206793+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "seed-directory-index",
+      "family": "seed",
+      "url": "https://seed.bytedance.com/en/blog",
+      "checkedAt": "2026-12-07T14:39:59.206793+08:00",
+      "status": "error"
+    },
+    {
+      "id": "grok-directory-index",
+      "family": "grok",
+      "url": "https://x.ai/news",
+      "checkedAt": "2026-12-07T14:39:59.206793+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "hunyuan-directory-hf",
+      "family": "hunyuan",
+      "url": "https://huggingface.co/api/models?author=tencent&sort=createdAt&direction=-1&limit=30",
+      "checkedAt": "2026-12-07T14:39:59.206793+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "ernie-directory-hf",
+      "family": "ernie",
+      "url": "https://huggingface.co/api/models?author=baidu&sort=createdAt&direction=-1&limit=30",
+      "checkedAt": "2026-12-07T14:39:59.206793+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "mistral-directory-index",
+      "family": "mistral",
+      "url": "https://mistral.ai/news",
+      "checkedAt": "2026-12-07T14:39:59.206793+08:00",
+      "status": "error"
+    },
+    {
+      "id": "llama-directory-index",
+      "family": "llama",
+      "url": "https://ai.meta.com/blog/",
+      "checkedAt": "2026-12-07T14:39:59.206793+08:00",
+      "status": "error"
+    },
+    {
+      "id": "seed-directory-hf",
+      "family": "seed",
+      "url": "https://huggingface.co/api/models?author=ByteDance-Seed&sort=createdAt&direction=-1&limit=30",
+      "checkedAt": "2026-12-07T14:41:51.852990+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "mistral-directory-hf",
+      "family": "mistral",
+      "url": "https://huggingface.co/api/models?author=mistralai&sort=createdAt&direction=-1&limit=30",
+      "checkedAt": "2026-12-07T14:41:51.852990+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "llama-directory-hf",
+      "family": "llama",
+      "url": "https://huggingface.co/api/models?author=meta-llama&sort=createdAt&direction=-1&limit=30",
+      "checkedAt": "2026-12-07T14:41:51.852990+08:00",
+      "status": "ok"
+    }
+  ],
+  "checkedAt": "2026-12-07T14:42:52.745225+08:00"
+}
