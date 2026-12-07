@@ -5,6 +5,6 @@
 :HL["/paper-daily-site/_next/static/media/geist_latin-s.p.0nja1mr3g.0er.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/paper-daily-site/_next/static/media/geist_mono_latin-s.p.0kq9e02l4tg-..woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/paper-daily-site/_next/static/media/source_serif_4_latin-s.p.0qxd.tkdo6fa~.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/paper-daily-site/_next/static/chunks/13e3ow2uc.w7z.css","style"]
-:HL["/paper-daily-site/_next/static/chunks/05n9y.75~7b1g.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"atlas","param":null,"prefetchHints":0,"slots":{"children":{"name":"models","param":null,"prefetchHints":0,"slots":{"children":{"name":"evolution","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}}}},"staleTime":300,"buildId":"MzkBah-DoHdRKgB2Tat40"}
+:HL["/paper-daily-site/_next/static/chunks/15~immq_h35br.css","style"]
+:HL["/paper-daily-site/_next/static/chunks/0fwj~2ct116mb.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"atlas","param":null,"prefetchHints":0,"slots":{"children":{"name":"models","param":null,"prefetchHints":0,"slots":{"children":{"name":"evolution","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}}}},"staleTime":300,"buildId":"FnsQKcBjRjAXgqLOTVe92"}

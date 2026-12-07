@@ -88,6 +88,66 @@
       "file": "llama.svg",
       "source": "https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/meta.svg",
       "sha256": "805ef9a35305393eb5a89be46b0708c9b119b3308ca44aaedd1457ff04857060"
+    },
+    {
+      "familyId": "anthropic",
+      "file": "anthropic.svg",
+      "source": "https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/anthropic.svg",
+      "sha256": "e833fdfa7e7187a86a05b870925067556a506dcd4239089aed73e1e58c9366a3"
+    },
+    {
+      "familyId": "meta",
+      "file": "meta.svg",
+      "source": "https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/meta.svg",
+      "sha256": "805ef9a35305393eb5a89be46b0708c9b119b3308ca44aaedd1457ff04857060"
+    },
+    {
+      "familyId": "reflection",
+      "file": "reflection.svg",
+      "source": "https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/reflection.svg",
+      "sha256": "4413f13599f431f05ed00c465ea0fcf03c7555dab6a6a3530b254e12cb012557"
+    },
+    {
+      "familyId": "alibaba",
+      "file": "alibaba.svg",
+      "source": "https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/alibaba.svg",
+      "sha256": "9ecd942970e4616933c9e1c014f58ad31ea4c1775efefc4f41b55ea166f443ee"
+    },
+    {
+      "familyId": "xai",
+      "file": "xai.svg",
+      "source": "https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/xai.svg",
+      "sha256": "89eb7de9f0d02a41cfecd9109e253d7fd3529e27467dee4254faa67f3ac21451"
+    },
+    {
+      "familyId": "bytedance",
+      "file": "bytedance.svg",
+      "source": "https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/bytedance.svg",
+      "sha256": "f7ae0a574bd2e28b17258e6e65061c564f764d807cba65d6d1013f50cbfdd7f5"
+    },
+    {
+      "familyId": "moonshot",
+      "file": "moonshot.svg",
+      "source": "https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/moonshot.svg",
+      "sha256": "435f41b74e6a87639b6bf860e9628f20cbe7d6229bece412d548f4cea3081852"
+    },
+    {
+      "familyId": "baidu",
+      "file": "baidu.svg",
+      "source": "https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/baidu.svg",
+      "sha256": "6eb0cf7d291162b803e0440e61b5a165fc9c36af61b83c8c90d69f5811177f65"
+    },
+    {
+      "familyId": "google",
+      "file": "google.svg",
+      "source": "https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/google.svg",
+      "sha256": "c4bb45d362cb0a98b33b1f2fb424db2a5cd95a90e1043ae4e387de81a5e64951"
+    },
+    {
+      "familyId": "tencent",
+      "file": "tencent.svg",
+      "source": "https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/tencent.svg",
+      "sha256": "24f53f9f8195a04d0183e5ffa6b3e05e783e043d56b11ed65d066eb9211e5dc8"
     }
   ]
 }
