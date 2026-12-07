@@ -139,7 +139,7 @@
       "id": "aa",
       "family": "aa",
       "url": "https://artificialanalysis.ai/leaderboards/models",
-      "checkedAt": "2026-12-07T14:42:52.745225+08:00",
+      "checkedAt": "2026-12-07T15:45:23.645606+08:00",
       "status": "error"
     },
     {
@@ -202,7 +202,7 @@
       "id": "seed-directory-index",
       "family": "seed",
       "url": "https://seed.bytedance.com/en/blog",
-      "checkedAt": "2026-12-07T14:39:59.206793+08:00",
+      "checkedAt": "2026-12-07T15:45:23.645606+08:00",
       "status": "error"
     },
     {
@@ -230,15 +230,15 @@
       "id": "mistral-directory-index",
       "family": "mistral",
       "url": "https://mistral.ai/news",
-      "checkedAt": "2026-12-07T14:39:59.206793+08:00",
+      "checkedAt": "2026-12-07T15:45:23.645606+08:00",
       "status": "error"
     },
     {
       "id": "llama-directory-index",
       "family": "llama",
-      "url": "https://ai.meta.com/blog/",
-      "checkedAt": "2026-12-07T14:39:59.206793+08:00",
-      "status": "error"
+      "url": "https://about.fb.com/?s=Muse",
+      "checkedAt": "2026-12-07T15:45:23.645606+08:00",
+      "status": "ok"
     },
     {
       "id": "seed-directory-hf",
@@ -304,5 +304,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-07T15:30:22.891025+08:00"
+  "checkedAt": "2026-12-07T15:45:23.645606+08:00"
 }
