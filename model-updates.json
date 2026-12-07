@@ -260,7 +260,49 @@
       "url": "https://huggingface.co/api/models?author=meta-llama&sort=createdAt&direction=-1&limit=30",
       "checkedAt": "2026-12-07T14:41:51.852990+08:00",
       "status": "ok"
+    },
+    {
+      "id": "reflection-directory-index",
+      "family": "reflection",
+      "url": "https://www.reflection.ai/blog",
+      "checkedAt": "2026-12-07T15:30:22.891025+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "reflection-directory-hf",
+      "family": "reflection",
+      "url": "https://huggingface.co/api/models?author=reflection&sort=createdAt&direction=-1&limit=30",
+      "checkedAt": "2026-12-07T15:30:22.891025+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "glm-source-f1db7ce988",
+      "family": "glm",
+      "url": "https://z.ai/blog/glm-5.4",
+      "checkedAt": "2026-12-07T15:30:22.891025+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "llama-source-033e5603f4",
+      "family": "llama",
+      "url": "https://about.fb.com/news/2026/10/introducing-muse-wonder-models/",
+      "checkedAt": "2026-12-07T15:30:22.891025+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "reflection-source-2f1af3f22b",
+      "family": "reflection",
+      "url": "https://www.reflection.ai/beam-model-card",
+      "checkedAt": "2026-12-07T15:30:22.891025+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "reflection-source-dca2fd2d72",
+      "family": "reflection",
+      "url": "https://www.reflection.ai/blog/beam-is-available",
+      "checkedAt": "2026-12-07T15:30:22.891025+08:00",
+      "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-07T14:42:52.745225+08:00"
+  "checkedAt": "2026-12-07T15:30:22.891025+08:00"
 }
