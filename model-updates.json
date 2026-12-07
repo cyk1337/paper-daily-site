@@ -1,6 +1,16 @@
 {
   "intervalHours": 12,
-  "events": [],
+  "events": [
+    {
+      "id": "03cfc8cc2e05077f695a",
+      "family": "aa",
+      "title": "Artificial Analysis · evaluation update",
+      "url": "https://artificialanalysis.ai/leaderboards/models",
+      "detectedAt": "2026-12-08T01:00:25.295231+08:00",
+      "kind": "changed",
+      "status": "structured-validated"
+    }
+  ],
   "checks": [
     {
       "id": "qwen-source-756563a414",
@@ -139,8 +149,8 @@
       "id": "aa",
       "family": "aa",
       "url": "https://artificialanalysis.ai/leaderboards/models",
-      "checkedAt": "2026-12-07T23:45:25.981987+08:00",
-      "status": "error"
+      "checkedAt": "2026-12-08T01:00:25.295231+08:00",
+      "status": "ok"
     },
     {
       "id": "openai-directory-feed",
@@ -202,7 +212,7 @@
       "id": "seed-directory-index",
       "family": "seed",
       "url": "https://seed.bytedance.com/en/blog",
-      "checkedAt": "2026-12-07T23:45:25.981987+08:00",
+      "checkedAt": "2026-12-08T01:00:25.295231+08:00",
       "status": "error"
     },
     {
@@ -230,7 +240,7 @@
       "id": "mistral-directory-index",
       "family": "mistral",
       "url": "https://mistral.ai/news",
-      "checkedAt": "2026-12-07T23:45:25.981987+08:00",
+      "checkedAt": "2026-12-08T01:00:25.295231+08:00",
       "status": "error"
     },
     {
@@ -304,5 +314,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-07T23:45:25.981987+08:00"
+  "checkedAt": "2026-12-08T01:00:25.295231+08:00"
 }
