@@ -139,7 +139,7 @@
       "id": "aa",
       "family": "aa",
       "url": "https://artificialanalysis.ai/leaderboards/models",
-      "checkedAt": "2026-12-07T22:45:24.686114+08:00",
+      "checkedAt": "2026-12-07T23:45:25.981987+08:00",
       "status": "error"
     },
     {
@@ -202,7 +202,7 @@
       "id": "seed-directory-index",
       "family": "seed",
       "url": "https://seed.bytedance.com/en/blog",
-      "checkedAt": "2026-12-07T22:45:24.686114+08:00",
+      "checkedAt": "2026-12-07T23:45:25.981987+08:00",
       "status": "error"
     },
     {
@@ -230,7 +230,7 @@
       "id": "mistral-directory-index",
       "family": "mistral",
       "url": "https://mistral.ai/news",
-      "checkedAt": "2026-12-07T22:45:24.686114+08:00",
+      "checkedAt": "2026-12-07T23:45:25.981987+08:00",
       "status": "error"
     },
     {
@@ -304,5 +304,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-07T22:45:24.686114+08:00"
+  "checkedAt": "2026-12-07T23:45:25.981987+08:00"
 }
