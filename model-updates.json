@@ -81,6 +81,15 @@
       "detectedAt": "2026-12-09T02:45:43.809599+08:00",
       "kind": "new",
       "status": "reading-queued"
+    },
+    {
+      "id": "b57f3855c77f8e6a1a0d",
+      "family": "gemini",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "detectedAt": "2026-12-09T06:15:23.027799+08:00",
+      "kind": "new",
+      "status": "reading-queued"
     }
   ],
   "checks": [
@@ -242,7 +251,7 @@
       "id": "gemini-directory-feed",
       "family": "gemini",
       "url": "https://blog.google/technology/ai/rss/",
-      "checkedAt": "2026-12-08T18:00:25.298436+08:00",
+      "checkedAt": "2026-12-09T06:15:23.027799+08:00",
       "status": "ok"
     },
     {
@@ -442,5 +451,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-09T06:00:22.939566+08:00"
+  "checkedAt": "2026-12-09T06:15:23.027799+08:00"
 }
