@@ -263,7 +263,7 @@
       "id": "kimi-directory-index",
       "family": "kimi",
       "url": "https://www.kimi.com/blog",
-      "checkedAt": "2026-12-09T02:15:43.331635+08:00",
+      "checkedAt": "2026-12-09T03:30:24.248188+08:00",
       "status": "error"
     },
     {
@@ -319,7 +319,7 @@
       "id": "llama-directory-index",
       "family": "llama",
       "url": "https://about.fb.com/?s=Muse",
-      "checkedAt": "2026-12-09T02:15:43.331635+08:00",
+      "checkedAt": "2026-12-09T03:30:24.248188+08:00",
       "status": "error"
     },
     {
@@ -442,5 +442,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-09T03:00:35.319431+08:00"
+  "checkedAt": "2026-12-09T03:30:24.248188+08:00"
 }
