@@ -129,8 +129,8 @@
       "id": "gemini-source-6825ae5281",
       "family": "gemini",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
-      "checkedAt": "2026-12-08T14:45:24.410034+08:00",
-      "status": "error"
+      "checkedAt": "2026-12-08T16:00:23.196237+08:00",
+      "status": "ok"
     },
     {
       "id": "gemini-source-be0aed2f51",
@@ -185,7 +185,7 @@
       "id": "aa",
       "family": "aa",
       "url": "https://artificialanalysis.ai/leaderboards/models",
-      "checkedAt": "2026-12-08T14:30:24.393943+08:00",
+      "checkedAt": "2026-12-08T15:45:22.970602+08:00",
       "status": "error"
     },
     {
@@ -206,8 +206,8 @@
       "id": "gemini-directory-feed",
       "family": "gemini",
       "url": "https://blog.google/technology/ai/rss/",
-      "checkedAt": "2026-12-08T14:45:24.410034+08:00",
-      "status": "ok"
+      "checkedAt": "2026-12-08T16:00:23.196237+08:00",
+      "status": "error"
     },
     {
       "id": "qwen-directory-qwen",
@@ -227,7 +227,7 @@
       "id": "kimi-directory-index",
       "family": "kimi",
       "url": "https://www.kimi.com/blog",
-      "checkedAt": "2026-12-08T14:45:24.410034+08:00",
+      "checkedAt": "2026-12-08T16:00:23.196237+08:00",
       "status": "error"
     },
     {
@@ -283,8 +283,8 @@
       "id": "llama-directory-index",
       "family": "llama",
       "url": "https://about.fb.com/?s=Muse",
-      "checkedAt": "2026-12-08T03:45:25.167315+08:00",
-      "status": "ok"
+      "checkedAt": "2026-12-08T16:00:23.196237+08:00",
+      "status": "error"
     },
     {
       "id": "seed-directory-hf",
@@ -318,21 +318,21 @@
       "id": "reflection-directory-hf",
       "family": "reflection",
       "url": "https://huggingface.co/api/models?author=reflection&sort=createdAt&direction=-1&limit=30",
-      "checkedAt": "2026-12-08T03:30:26.201779+08:00",
+      "checkedAt": "2026-12-08T15:45:22.970602+08:00",
       "status": "ok"
     },
     {
       "id": "glm-source-f1db7ce988",
       "family": "glm",
       "url": "https://z.ai/blog/glm-5.4",
-      "checkedAt": "2026-12-08T03:30:26.201779+08:00",
+      "checkedAt": "2026-12-08T15:45:22.970602+08:00",
       "status": "ok"
     },
     {
       "id": "llama-source-033e5603f4",
       "family": "llama",
       "url": "https://about.fb.com/news/2026/10/introducing-muse-wonder-models/",
-      "checkedAt": "2026-12-08T03:30:26.201779+08:00",
+      "checkedAt": "2026-12-08T15:45:22.970602+08:00",
       "status": "ok"
     },
     {
@@ -385,5 +385,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-08T15:00:24.225246+08:00"
+  "checkedAt": "2026-12-08T16:00:23.196237+08:00"
 }
