@@ -45,6 +45,15 @@
       "detectedAt": "2026-12-08T14:45:24.410034+08:00",
       "kind": "new",
       "status": "reading-queued"
+    },
+    {
+      "id": "484d9ba14d0fc64ecaa4",
+      "family": "gemini",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "detectedAt": "2026-12-08T18:00:25.298436+08:00",
+      "kind": "new",
+      "status": "reading-queued"
     }
   ],
   "checks": [
@@ -185,7 +194,7 @@
       "id": "aa",
       "family": "aa",
       "url": "https://artificialanalysis.ai/leaderboards/models",
-      "checkedAt": "2026-12-08T16:45:24.029443+08:00",
+      "checkedAt": "2026-12-08T18:00:25.298436+08:00",
       "status": "error"
     },
     {
@@ -206,7 +215,7 @@
       "id": "gemini-directory-feed",
       "family": "gemini",
       "url": "https://blog.google/technology/ai/rss/",
-      "checkedAt": "2026-12-08T17:00:24.196207+08:00",
+      "checkedAt": "2026-12-08T18:00:25.298436+08:00",
       "status": "ok"
     },
     {
@@ -227,7 +236,7 @@
       "id": "kimi-directory-index",
       "family": "kimi",
       "url": "https://www.kimi.com/blog",
-      "checkedAt": "2026-12-08T17:00:24.196207+08:00",
+      "checkedAt": "2026-12-08T18:00:25.298436+08:00",
       "status": "error"
     },
     {
@@ -283,7 +292,7 @@
       "id": "llama-directory-index",
       "family": "llama",
       "url": "https://about.fb.com/?s=Muse",
-      "checkedAt": "2026-12-08T17:00:24.196207+08:00",
+      "checkedAt": "2026-12-08T18:00:25.298436+08:00",
       "status": "error"
     },
     {
@@ -383,7 +392,14 @@
       "url": "https://www.minimax.io/blog/mflashkv-open",
       "checkedAt": "2026-12-08T15:00:24.225246+08:00",
       "status": "ok"
+    },
+    {
+      "id": "discovered-e247d10d1448",
+      "family": "gemini",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "checkedAt": "2026-12-08T18:15:24.619397+08:00",
+      "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-08T17:30:24.140633+08:00"
+  "checkedAt": "2026-12-08T18:15:24.619397+08:00"
 }
