@@ -18,6 +18,15 @@
       "detectedAt": "2026-12-08T03:45:25.167315+08:00",
       "kind": "new",
       "status": "reading-queued"
+    },
+    {
+      "id": "16026c4278b0c3dd95d1",
+      "family": "reflection",
+      "title": "Pretraining Beam 2",
+      "url": "https://www.reflection.ai/blog/pretraining-beam2",
+      "detectedAt": "2026-12-08T12:27:26.273965+08:00",
+      "kind": "new",
+      "status": "reading-queued"
     }
   ],
   "checks": [
@@ -284,7 +293,7 @@
       "id": "reflection-directory-index",
       "family": "reflection",
       "url": "https://www.reflection.ai/blog",
-      "checkedAt": "2026-12-08T03:30:26.201779+08:00",
+      "checkedAt": "2026-12-08T12:27:26.273965+08:00",
       "status": "ok"
     },
     {
@@ -328,7 +337,21 @@
       "url": "https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/",
       "checkedAt": "2026-12-08T04:00:25.606039+08:00",
       "status": "ok"
+    },
+    {
+      "id": "reflection-source-943ea335ab",
+      "family": "reflection",
+      "url": "https://reflection.ai/blog/pretraining-beam2",
+      "checkedAt": "2026-12-08T12:30:24.447236+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-d4995d962d72",
+      "family": "reflection",
+      "url": "https://www.reflection.ai/blog/pretraining-beam2",
+      "checkedAt": "2026-12-08T12:30:24.447236+08:00",
+      "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-08T11:30:24.559738+08:00"
+  "checkedAt": "2026-12-08T12:30:24.447236+08:00"
 }
