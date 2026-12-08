@@ -328,8 +328,8 @@
     {
       "id": "reflection-directory-index",
       "family": "reflection",
-      "url": "https://www.reflection.ai/blog",
-      "checkedAt": "2026-12-08T12:27:26.273965+08:00",
+      "url": "https://reflection.ai/blog",
+      "checkedAt": "2026-12-09T00:30:24.208524+08:00",
       "status": "ok"
     },
     {
@@ -410,5 +410,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-09T00:00:26.716068+08:00"
+  "checkedAt": "2026-12-09T00:30:24.208524+08:00"
 }
