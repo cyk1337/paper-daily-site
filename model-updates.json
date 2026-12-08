@@ -410,14 +410,14 @@
       "id": "discovered-bca108e4c77b",
       "family": "openai",
       "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
-      "checkedAt": "2026-12-08T15:00:24.225246+08:00",
+      "checkedAt": "2026-12-09T03:00:35.319431+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-ec91f2dd3ed1",
       "family": "minimax",
       "url": "https://www.minimax.io/blog/mflashkv-open",
-      "checkedAt": "2026-12-08T15:00:24.225246+08:00",
+      "checkedAt": "2026-12-09T03:00:35.319431+08:00",
       "status": "ok"
     },
     {
@@ -426,7 +426,21 @@
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
       "checkedAt": "2026-12-08T18:15:24.619397+08:00",
       "status": "ok"
+    },
+    {
+      "id": "discovered-6e720a665ec5",
+      "family": "openai",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "checkedAt": "2026-12-09T03:00:35.319431+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-9d9823e93f22",
+      "family": "openai",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "checkedAt": "2026-12-09T03:00:35.319431+08:00",
+      "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-09T02:45:43.809599+08:00"
+  "checkedAt": "2026-12-09T03:00:35.319431+08:00"
 }
