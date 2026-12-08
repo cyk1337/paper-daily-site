@@ -194,7 +194,7 @@
       "id": "aa",
       "family": "aa",
       "url": "https://artificialanalysis.ai/leaderboards/models",
-      "checkedAt": "2026-12-08T18:00:25.298436+08:00",
+      "checkedAt": "2026-12-08T19:15:23.222253+08:00",
       "status": "error"
     },
     {
@@ -236,7 +236,7 @@
       "id": "kimi-directory-index",
       "family": "kimi",
       "url": "https://www.kimi.com/blog",
-      "checkedAt": "2026-12-08T18:00:25.298436+08:00",
+      "checkedAt": "2026-12-08T19:15:23.222253+08:00",
       "status": "error"
     },
     {
@@ -292,7 +292,7 @@
       "id": "llama-directory-index",
       "family": "llama",
       "url": "https://about.fb.com/?s=Muse",
-      "checkedAt": "2026-12-08T18:00:25.298436+08:00",
+      "checkedAt": "2026-12-08T19:15:23.222253+08:00",
       "status": "error"
     },
     {
@@ -401,5 +401,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-08T18:30:25.198192+08:00"
+  "checkedAt": "2026-12-08T19:15:23.222253+08:00"
 }
