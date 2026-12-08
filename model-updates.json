@@ -165,8 +165,8 @@
       "id": "gemini-source-6825ae5281",
       "family": "gemini",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
-      "checkedAt": "2026-12-08T16:00:23.196237+08:00",
-      "status": "ok"
+      "checkedAt": "2026-12-09T04:00:23.610862+08:00",
+      "status": "error"
     },
     {
       "id": "gemini-source-be0aed2f51",
@@ -284,7 +284,7 @@
       "id": "seed-directory-index",
       "family": "seed",
       "url": "https://seed.bytedance.com/en/blog",
-      "checkedAt": "2026-12-09T02:45:43.809599+08:00",
+      "checkedAt": "2026-12-09T04:00:23.610862+08:00",
       "status": "error"
     },
     {
@@ -312,7 +312,7 @@
       "id": "mistral-directory-index",
       "family": "mistral",
       "url": "https://mistral.ai/news",
-      "checkedAt": "2026-12-09T02:45:43.809599+08:00",
+      "checkedAt": "2026-12-09T04:00:23.610862+08:00",
       "status": "error"
     },
     {
@@ -442,5 +442,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-09T03:45:25.758876+08:00"
+  "checkedAt": "2026-12-09T04:00:23.610862+08:00"
 }
