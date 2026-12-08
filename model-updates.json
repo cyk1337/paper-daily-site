@@ -293,7 +293,7 @@
       "id": "seed-directory-index",
       "family": "seed",
       "url": "https://seed.bytedance.com/en/blog",
-      "checkedAt": "2026-12-09T05:15:23.909552+08:00",
+      "checkedAt": "2026-12-09T06:30:22.533937+08:00",
       "status": "error"
     },
     {
@@ -321,7 +321,7 @@
       "id": "mistral-directory-index",
       "family": "mistral",
       "url": "https://mistral.ai/news",
-      "checkedAt": "2026-12-09T05:15:23.909552+08:00",
+      "checkedAt": "2026-12-09T06:30:22.533937+08:00",
       "status": "error"
     },
     {
@@ -433,7 +433,7 @@
       "id": "discovered-e247d10d1448",
       "family": "gemini",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "checkedAt": "2026-12-08T18:15:24.619397+08:00",
+      "checkedAt": "2026-12-09T06:30:22.533937+08:00",
       "status": "ok"
     },
     {
@@ -449,7 +449,14 @@
       "url": "https://openai.com/index/millennium-expands-openai-access",
       "checkedAt": "2026-12-09T03:00:35.319431+08:00",
       "status": "ok"
+    },
+    {
+      "id": "discovered-c876d96cc3a8",
+      "family": "gemini",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "checkedAt": "2026-12-09T06:30:22.533937+08:00",
+      "status": "error"
     }
   ],
-  "checkedAt": "2026-12-09T06:15:23.027799+08:00"
+  "checkedAt": "2026-12-09T06:30:22.533937+08:00"
 }
