@@ -206,8 +206,8 @@
       "id": "gemini-directory-feed",
       "family": "gemini",
       "url": "https://blog.google/technology/ai/rss/",
-      "checkedAt": "2026-12-08T16:00:23.196237+08:00",
-      "status": "error"
+      "checkedAt": "2026-12-08T17:00:24.196207+08:00",
+      "status": "ok"
     },
     {
       "id": "qwen-directory-qwen",
@@ -227,7 +227,7 @@
       "id": "kimi-directory-index",
       "family": "kimi",
       "url": "https://www.kimi.com/blog",
-      "checkedAt": "2026-12-08T16:00:23.196237+08:00",
+      "checkedAt": "2026-12-08T17:00:24.196207+08:00",
       "status": "error"
     },
     {
@@ -283,7 +283,7 @@
       "id": "llama-directory-index",
       "family": "llama",
       "url": "https://about.fb.com/?s=Muse",
-      "checkedAt": "2026-12-08T16:00:23.196237+08:00",
+      "checkedAt": "2026-12-08T17:00:24.196207+08:00",
       "status": "error"
     },
     {
@@ -385,5 +385,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-08T16:45:24.029443+08:00"
+  "checkedAt": "2026-12-08T17:00:24.196207+08:00"
 }
