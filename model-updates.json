@@ -90,6 +90,15 @@
       "detectedAt": "2026-12-09T06:15:23.027799+08:00",
       "kind": "new",
       "status": "reading-queued"
+    },
+    {
+      "id": "dfdec653734a979ee21e",
+      "family": "gemini",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "detectedAt": "2026-12-09T07:15:25.651215+08:00",
+      "kind": "new",
+      "status": "reading-queued"
     }
   ],
   "checks": [
@@ -251,7 +260,7 @@
       "id": "gemini-directory-feed",
       "family": "gemini",
       "url": "https://blog.google/technology/ai/rss/",
-      "checkedAt": "2026-12-09T06:15:23.027799+08:00",
+      "checkedAt": "2026-12-09T07:15:25.651215+08:00",
       "status": "ok"
     },
     {
@@ -458,5 +467,5 @@
       "status": "error"
     }
   ],
-  "checkedAt": "2026-12-09T07:00:24.446428+08:00"
+  "checkedAt": "2026-12-09T07:15:25.651215+08:00"
 }
