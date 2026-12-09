@@ -299,7 +299,7 @@
       "id": "kimi-directory-index",
       "family": "kimi",
       "url": "https://www.kimi.com/blog",
-      "checkedAt": "2026-12-09T14:45:27.304992+08:00",
+      "checkedAt": "2026-12-09T15:59:16.375125+08:00",
       "status": "error"
     },
     {
@@ -355,7 +355,7 @@
       "id": "llama-directory-index",
       "family": "llama",
       "url": "https://about.fb.com/?s=Muse",
-      "checkedAt": "2026-12-09T14:45:27.304992+08:00",
+      "checkedAt": "2026-12-09T15:59:16.375125+08:00",
       "status": "error"
     },
     {
@@ -390,21 +390,21 @@
       "id": "reflection-directory-hf",
       "family": "reflection",
       "url": "https://huggingface.co/api/models?author=reflection&sort=createdAt&direction=-1&limit=30",
-      "checkedAt": "2026-12-09T03:45:25.758876+08:00",
+      "checkedAt": "2026-12-09T15:59:16.375125+08:00",
       "status": "ok"
     },
     {
       "id": "glm-source-f1db7ce988",
       "family": "glm",
       "url": "https://z.ai/blog/glm-5.4",
-      "checkedAt": "2026-12-09T03:45:25.758876+08:00",
+      "checkedAt": "2026-12-09T15:59:16.375125+08:00",
       "status": "ok"
     },
     {
       "id": "llama-source-033e5603f4",
       "family": "llama",
       "url": "https://about.fb.com/news/2026/10/introducing-muse-wonder-models/",
-      "checkedAt": "2026-12-09T03:45:25.758876+08:00",
+      "checkedAt": "2026-12-09T15:59:16.375125+08:00",
       "status": "ok"
     },
     {
@@ -446,14 +446,14 @@
       "id": "discovered-bca108e4c77b",
       "family": "openai",
       "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
-      "checkedAt": "2026-12-09T03:00:35.319431+08:00",
+      "checkedAt": "2026-12-09T15:15:23.156507+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-ec91f2dd3ed1",
       "family": "minimax",
       "url": "https://www.minimax.io/blog/mflashkv-open",
-      "checkedAt": "2026-12-09T03:00:35.319431+08:00",
+      "checkedAt": "2026-12-09T15:15:23.156507+08:00",
       "status": "ok"
     },
     {
@@ -467,14 +467,14 @@
       "id": "discovered-6e720a665ec5",
       "family": "openai",
       "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "checkedAt": "2026-12-09T03:00:35.319431+08:00",
+      "checkedAt": "2026-12-09T15:15:23.156507+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-9d9823e93f22",
       "family": "openai",
       "url": "https://openai.com/index/millennium-expands-openai-access",
-      "checkedAt": "2026-12-09T03:00:35.319431+08:00",
+      "checkedAt": "2026-12-09T15:15:23.156507+08:00",
       "status": "ok"
     },
     {
@@ -490,7 +490,14 @@
       "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
       "checkedAt": "2026-12-09T07:30:23.050542+08:00",
       "status": "ok"
+    },
+    {
+      "id": "discovered-ed1489c8631c",
+      "family": "openai",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "checkedAt": "2026-12-09T15:15:23.156507+08:00",
+      "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-09T15:00:24.645503+08:00"
+  "checkedAt": "2026-12-09T15:59:16.375125+08:00"
 }
