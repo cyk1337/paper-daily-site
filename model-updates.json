@@ -311,7 +311,7 @@
       "id": "seed-directory-index",
       "family": "seed",
       "url": "https://seed.bytedance.com/en/blog",
-      "checkedAt": "2026-12-09T09:30:24.018767+08:00",
+      "checkedAt": "2026-12-09T10:30:25.250849+08:00",
       "status": "error"
     },
     {
@@ -339,7 +339,7 @@
       "id": "mistral-directory-index",
       "family": "mistral",
       "url": "https://mistral.ai/news",
-      "checkedAt": "2026-12-09T09:30:24.018767+08:00",
+      "checkedAt": "2026-12-09T10:30:25.250849+08:00",
       "status": "error"
     },
     {
@@ -483,5 +483,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-09T10:26:38.216403+08:00"
+  "checkedAt": "2026-12-09T10:30:25.250849+08:00"
 }
