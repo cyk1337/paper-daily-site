@@ -473,14 +473,14 @@
       "id": "discovered-bca108e4c77b",
       "family": "openai",
       "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
-      "checkedAt": "2026-12-09T15:15:23.156507+08:00",
+      "checkedAt": "2026-12-10T03:15:23.736381+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-ec91f2dd3ed1",
       "family": "minimax",
       "url": "https://www.minimax.io/blog/mflashkv-open",
-      "checkedAt": "2026-12-09T15:15:23.156507+08:00",
+      "checkedAt": "2026-12-10T03:15:23.736381+08:00",
       "status": "ok"
     },
     {
@@ -494,14 +494,14 @@
       "id": "discovered-6e720a665ec5",
       "family": "openai",
       "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "checkedAt": "2026-12-09T15:15:23.156507+08:00",
+      "checkedAt": "2026-12-10T03:15:23.736381+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-9d9823e93f22",
       "family": "openai",
       "url": "https://openai.com/index/millennium-expands-openai-access",
-      "checkedAt": "2026-12-09T15:15:23.156507+08:00",
+      "checkedAt": "2026-12-10T03:15:23.736381+08:00",
       "status": "ok"
     },
     {
@@ -522,9 +522,23 @@
       "id": "discovered-ed1489c8631c",
       "family": "openai",
       "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "checkedAt": "2026-12-09T15:15:23.156507+08:00",
+      "checkedAt": "2026-12-10T03:15:23.736381+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-8e6b1c07d0ac",
+      "family": "openai",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "checkedAt": "2026-12-10T03:15:23.736381+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-f9f22194ae75",
+      "family": "hunyuan",
+      "url": "https://huggingface.co/tencent/WePocketModel1.0-2B-MLX-4bit/raw/main/README.md",
+      "checkedAt": "2026-12-10T03:15:23.736381+08:00",
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-10T03:00:24.729361+08:00"
+  "checkedAt": "2026-12-10T03:15:23.736381+08:00"
 }
