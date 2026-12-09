@@ -326,7 +326,7 @@
       "id": "kimi-directory-index",
       "family": "kimi",
       "url": "https://www.kimi.com/blog",
-      "checkedAt": "2026-12-10T03:00:24.729361+08:00",
+      "checkedAt": "2026-12-10T04:15:24.051930+08:00",
       "status": "error"
     },
     {
@@ -382,7 +382,7 @@
       "id": "llama-directory-index",
       "family": "llama",
       "url": "https://about.fb.com/?s=Muse",
-      "checkedAt": "2026-12-10T03:00:24.729361+08:00",
+      "checkedAt": "2026-12-10T04:15:24.051930+08:00",
       "status": "error"
     },
     {
@@ -417,21 +417,21 @@
       "id": "reflection-directory-hf",
       "family": "reflection",
       "url": "https://huggingface.co/api/models?author=reflection&sort=createdAt&direction=-1&limit=30",
-      "checkedAt": "2026-12-09T15:59:16.375125+08:00",
+      "checkedAt": "2026-12-10T04:00:23.329609+08:00",
       "status": "ok"
     },
     {
       "id": "glm-source-f1db7ce988",
       "family": "glm",
       "url": "https://z.ai/blog/glm-5.4",
-      "checkedAt": "2026-12-09T15:59:16.375125+08:00",
+      "checkedAt": "2026-12-10T04:00:23.329609+08:00",
       "status": "ok"
     },
     {
       "id": "llama-source-033e5603f4",
       "family": "llama",
       "url": "https://about.fb.com/news/2026/10/introducing-muse-wonder-models/",
-      "checkedAt": "2026-12-09T15:59:16.375125+08:00",
+      "checkedAt": "2026-12-10T04:00:23.329609+08:00",
       "status": "ok"
     },
     {
@@ -540,5 +540,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-10T03:30:24.433000+08:00"
+  "checkedAt": "2026-12-10T04:15:24.051930+08:00"
 }
