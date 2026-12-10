@@ -536,7 +536,7 @@
       "id": "aa",
       "family": "aa",
       "url": "https://artificialanalysis.ai/leaderboards/models",
-      "checkedAt": "2026-12-11T03:45:26.001300+08:00",
+      "checkedAt": "2026-12-11T05:00:22.801576+08:00",
       "status": "error"
     },
     {
@@ -967,5 +967,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-11T04:30:25.799129+08:00"
+  "checkedAt": "2026-12-11T05:00:22.801576+08:00"
 }
