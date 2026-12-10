@@ -578,7 +578,7 @@
       "id": "kimi-directory-index",
       "family": "kimi",
       "url": "https://www.kimi.com/blog",
-      "checkedAt": "2026-12-11T02:30:23.666040+08:00",
+      "checkedAt": "2026-12-11T03:30:25.599716+08:00",
       "status": "error"
     },
     {
@@ -599,7 +599,7 @@
       "id": "seed-directory-index",
       "family": "seed",
       "url": "https://seed.bytedance.com/en/blog",
-      "checkedAt": "2026-12-11T02:30:23.666040+08:00",
+      "checkedAt": "2026-12-11T03:30:25.599716+08:00",
       "status": "error"
     },
     {
@@ -627,14 +627,14 @@
       "id": "mistral-directory-index",
       "family": "mistral",
       "url": "https://mistral.ai/news",
-      "checkedAt": "2026-12-11T02:30:23.666040+08:00",
+      "checkedAt": "2026-12-11T03:30:25.599716+08:00",
       "status": "error"
     },
     {
       "id": "llama-directory-index",
       "family": "llama",
       "url": "https://about.fb.com/?s=Muse",
-      "checkedAt": "2026-12-11T02:30:23.666040+08:00",
+      "checkedAt": "2026-12-11T03:30:25.599716+08:00",
       "status": "error"
     },
     {
@@ -844,65 +844,128 @@
       "id": "discovered-b748268355a0",
       "family": "hunyuan",
       "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-35B-A3B-GGUF/raw/main/README.md",
-      "checkedAt": "2026-12-10T15:30:23.417903+08:00",
+      "checkedAt": "2026-12-11T03:30:25.599716+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-456762576a4f",
       "family": "hunyuan",
       "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-9B-GGUF/raw/main/README.md",
-      "checkedAt": "2026-12-10T15:30:23.417903+08:00",
+      "checkedAt": "2026-12-11T03:30:25.599716+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-e249e7abb3c6",
       "family": "hunyuan",
       "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-5B-GGUF/raw/main/README.md",
-      "checkedAt": "2026-12-10T15:30:23.417903+08:00",
+      "checkedAt": "2026-12-11T03:30:25.599716+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-03b6dded13b0",
       "family": "hunyuan",
       "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-3B-GGUF/raw/main/README.md",
-      "checkedAt": "2026-12-10T15:30:23.417903+08:00",
+      "checkedAt": "2026-12-11T03:30:25.599716+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-b1a4d035d319",
       "family": "hunyuan",
       "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-0.9B-GGUF/raw/main/README.md",
-      "checkedAt": "2026-12-10T15:30:23.417903+08:00",
+      "checkedAt": "2026-12-11T03:30:25.599716+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-c4628ca2045d",
       "family": "hunyuan",
       "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-35B-A3B-FP8/raw/main/README.md",
-      "checkedAt": "2026-12-10T15:30:23.417903+08:00",
+      "checkedAt": "2026-12-11T03:30:25.599716+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-e7b59ba0520e",
       "family": "hunyuan",
       "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-9B-FP8/raw/main/README.md",
-      "checkedAt": "2026-12-10T15:30:23.417903+08:00",
+      "checkedAt": "2026-12-11T03:30:25.599716+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-287ebe395eaf",
       "family": "hunyuan",
       "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-5B-FP8/raw/main/README.md",
-      "checkedAt": "2026-12-10T15:30:23.417903+08:00",
+      "checkedAt": "2026-12-11T03:30:25.599716+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-dcce4ac04ce5",
       "family": "hunyuan",
       "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-3B-FP8/raw/main/README.md",
-      "checkedAt": "2026-12-10T15:30:23.417903+08:00",
+      "checkedAt": "2026-12-11T03:30:25.599716+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-41662e5aecd5",
+      "family": "openai",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "checkedAt": "2026-12-11T03:30:25.599716+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-cf030aa2cfc2",
+      "family": "openai",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "checkedAt": "2026-12-11T03:30:25.599716+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-697bdb4187ed",
+      "family": "qwen",
+      "url": "https://qwen.ai/blog?id=qwen-svg",
+      "checkedAt": "2026-12-11T03:30:25.599716+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-a9c17a3b7359",
+      "family": "hunyuan",
+      "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-0.9B-FP8/raw/main/README.md",
+      "checkedAt": "2026-12-11T03:30:25.599716+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-d45894a6cb14",
+      "family": "hunyuan",
+      "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-35B-A3B/raw/main/README.md",
+      "checkedAt": "2026-12-11T03:30:25.599716+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-ea492c0aee17",
+      "family": "hunyuan",
+      "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-9B/raw/main/README.md",
+      "checkedAt": "2026-12-11T03:30:25.599716+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-d1e6d1464a45",
+      "family": "hunyuan",
+      "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-5B/raw/main/README.md",
+      "checkedAt": "2026-12-11T03:30:25.599716+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-ed12aa8ee906",
+      "family": "hunyuan",
+      "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-3B/raw/main/README.md",
+      "checkedAt": "2026-12-11T03:30:25.599716+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-bc2d8f6316fd",
+      "family": "hunyuan",
+      "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-0.9B/raw/main/README.md",
+      "checkedAt": "2026-12-11T03:30:25.599716+08:00",
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-11T03:15:24.468312+08:00"
+  "checkedAt": "2026-12-11T03:30:25.599716+08:00"
 }
