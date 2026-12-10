@@ -399,8 +399,8 @@
       "id": "gemini-source-6825ae5281",
       "family": "gemini",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
-      "checkedAt": "2026-12-10T06:30:24.376834+08:00",
-      "status": "ok"
+      "checkedAt": "2026-12-10T18:30:25.740920+08:00",
+      "status": "error"
     },
     {
       "id": "gemini-source-be0aed2f51",
@@ -497,7 +497,7 @@
       "id": "kimi-directory-index",
       "family": "kimi",
       "url": "https://www.kimi.com/blog",
-      "checkedAt": "2026-12-10T17:30:25.615172+08:00",
+      "checkedAt": "2026-12-10T18:30:25.740920+08:00",
       "status": "error"
     },
     {
@@ -518,7 +518,7 @@
       "id": "seed-directory-index",
       "family": "seed",
       "url": "https://seed.bytedance.com/en/blog",
-      "checkedAt": "2026-12-10T17:30:25.615172+08:00",
+      "checkedAt": "2026-12-10T18:30:25.740920+08:00",
       "status": "error"
     },
     {
@@ -546,14 +546,14 @@
       "id": "mistral-directory-index",
       "family": "mistral",
       "url": "https://mistral.ai/news",
-      "checkedAt": "2026-12-10T17:30:25.615172+08:00",
+      "checkedAt": "2026-12-10T18:30:25.740920+08:00",
       "status": "error"
     },
     {
       "id": "llama-directory-index",
       "family": "llama",
       "url": "https://about.fb.com/?s=Muse",
-      "checkedAt": "2026-12-10T17:30:25.615172+08:00",
+      "checkedAt": "2026-12-10T18:30:25.740920+08:00",
       "status": "error"
     },
     {
@@ -823,5 +823,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-10T17:30:25.615172+08:00"
+  "checkedAt": "2026-12-10T18:30:25.740920+08:00"
 }
