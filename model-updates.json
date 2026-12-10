@@ -556,7 +556,21 @@
       "url": "https://huggingface.co/tencent/WePocketModel1.0-2B-MLX-4bit/raw/main/README.md",
       "checkedAt": "2026-12-10T03:15:23.736381+08:00",
       "status": "ok"
+    },
+    {
+      "id": "discovered-24af17d4f6e9",
+      "family": "gemini",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "checkedAt": "2026-12-10T07:45:24.471422+08:00",
+      "status": "error"
+    },
+    {
+      "id": "discovered-68198ff7b36f",
+      "family": "gemini",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "checkedAt": "2026-12-10T07:45:24.471422+08:00",
+      "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-10T07:30:24.767502+08:00"
+  "checkedAt": "2026-12-10T07:45:24.471422+08:00"
 }
