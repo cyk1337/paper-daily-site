@@ -497,7 +497,7 @@
       "id": "kimi-directory-index",
       "family": "kimi",
       "url": "https://www.kimi.com/blog",
-      "checkedAt": "2026-12-10T14:15:24.257301+08:00",
+      "checkedAt": "2026-12-10T15:30:23.417903+08:00",
       "status": "error"
     },
     {
@@ -518,7 +518,7 @@
       "id": "seed-directory-index",
       "family": "seed",
       "url": "https://seed.bytedance.com/en/blog",
-      "checkedAt": "2026-12-10T14:15:24.257301+08:00",
+      "checkedAt": "2026-12-10T15:30:23.417903+08:00",
       "status": "error"
     },
     {
@@ -546,14 +546,14 @@
       "id": "mistral-directory-index",
       "family": "mistral",
       "url": "https://mistral.ai/news",
-      "checkedAt": "2026-12-10T14:15:24.257301+08:00",
+      "checkedAt": "2026-12-10T15:30:23.417903+08:00",
       "status": "error"
     },
     {
       "id": "llama-directory-index",
       "family": "llama",
       "url": "https://about.fb.com/?s=Muse",
-      "checkedAt": "2026-12-10T14:15:24.257301+08:00",
+      "checkedAt": "2026-12-10T15:30:23.417903+08:00",
       "status": "error"
     },
     {
@@ -707,7 +707,7 @@
       "id": "discovered-f9f22194ae75",
       "family": "hunyuan",
       "url": "https://huggingface.co/tencent/WePocketModel1.0-2B-MLX-4bit/raw/main/README.md",
-      "checkedAt": "2026-12-10T03:15:23.736381+08:00",
+      "checkedAt": "2026-12-10T15:30:23.417903+08:00",
       "status": "ok"
     },
     {
@@ -723,7 +723,105 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
       "checkedAt": "2026-12-10T07:45:24.471422+08:00",
       "status": "ok"
+    },
+    {
+      "id": "discovered-9aaa3714ce73",
+      "family": "openai",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "checkedAt": "2026-12-10T15:30:23.417903+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-d07834eb3d56",
+      "family": "openai",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "checkedAt": "2026-12-10T15:30:23.417903+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-f3db25ee9df2",
+      "family": "hunyuan",
+      "url": "https://huggingface.co/tencent/WeMM-Embedding-9B-GGUF/raw/main/README.md",
+      "checkedAt": "2026-12-10T15:30:23.417903+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-e43e9442d6eb",
+      "family": "hunyuan",
+      "url": "https://huggingface.co/tencent/WeMM-Embedding-4B-GGUF/raw/main/README.md",
+      "checkedAt": "2026-12-10T15:30:23.417903+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-cc10182d20ad",
+      "family": "hunyuan",
+      "url": "https://huggingface.co/tencent/WeMM-Embedding-2B-GGUF/raw/main/README.md",
+      "checkedAt": "2026-12-10T15:30:23.417903+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-b748268355a0",
+      "family": "hunyuan",
+      "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-35B-A3B-GGUF/raw/main/README.md",
+      "checkedAt": "2026-12-10T15:30:23.417903+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-456762576a4f",
+      "family": "hunyuan",
+      "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-9B-GGUF/raw/main/README.md",
+      "checkedAt": "2026-12-10T15:30:23.417903+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-e249e7abb3c6",
+      "family": "hunyuan",
+      "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-5B-GGUF/raw/main/README.md",
+      "checkedAt": "2026-12-10T15:30:23.417903+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-03b6dded13b0",
+      "family": "hunyuan",
+      "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-3B-GGUF/raw/main/README.md",
+      "checkedAt": "2026-12-10T15:30:23.417903+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-b1a4d035d319",
+      "family": "hunyuan",
+      "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-0.9B-GGUF/raw/main/README.md",
+      "checkedAt": "2026-12-10T15:30:23.417903+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-c4628ca2045d",
+      "family": "hunyuan",
+      "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-35B-A3B-FP8/raw/main/README.md",
+      "checkedAt": "2026-12-10T15:30:23.417903+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-e7b59ba0520e",
+      "family": "hunyuan",
+      "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-9B-FP8/raw/main/README.md",
+      "checkedAt": "2026-12-10T15:30:23.417903+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-287ebe395eaf",
+      "family": "hunyuan",
+      "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-5B-FP8/raw/main/README.md",
+      "checkedAt": "2026-12-10T15:30:23.417903+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-dcce4ac04ce5",
+      "family": "hunyuan",
+      "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-3B-FP8/raw/main/README.md",
+      "checkedAt": "2026-12-10T15:30:23.417903+08:00",
+      "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-10T15:15:23.079309+08:00"
+  "checkedAt": "2026-12-10T15:30:23.417903+08:00"
 }
