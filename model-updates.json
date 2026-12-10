@@ -561,8 +561,8 @@
       "id": "discovered-24af17d4f6e9",
       "family": "gemini",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "checkedAt": "2026-12-10T07:45:24.471422+08:00",
-      "status": "error"
+      "checkedAt": "2026-12-10T09:00:24.140779+08:00",
+      "status": "ok"
     },
     {
       "id": "discovered-68198ff7b36f",
@@ -572,5 +572,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-10T08:45:24.252750+08:00"
+  "checkedAt": "2026-12-10T09:00:24.140779+08:00"
 }
