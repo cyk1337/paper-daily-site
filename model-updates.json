@@ -581,7 +581,7 @@
       "id": "reflection-directory-index",
       "family": "reflection",
       "url": "https://reflection.ai/blog",
-      "checkedAt": "2026-12-10T13:00:23.120982+08:00",
+      "checkedAt": "2026-12-11T01:00:23.779881+08:00",
       "status": "ok"
     },
     {
@@ -630,7 +630,7 @@
       "id": "reflection-source-943ea335ab",
       "family": "reflection",
       "url": "https://reflection.ai/blog/pretraining-beam2",
-      "checkedAt": "2026-12-10T13:00:23.120982+08:00",
+      "checkedAt": "2026-12-11T01:00:23.779881+08:00",
       "status": "ok"
     },
     {
@@ -823,5 +823,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-11T00:30:22.424918+08:00"
+  "checkedAt": "2026-12-11T01:00:23.779881+08:00"
 }
