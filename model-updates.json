@@ -455,8 +455,8 @@
       "id": "aa",
       "family": "aa",
       "url": "https://artificialanalysis.ai/leaderboards/models",
-      "checkedAt": "2026-12-10T14:30:23.924838+08:00",
-      "status": "ok"
+      "checkedAt": "2026-12-11T02:45:23.388259+08:00",
+      "status": "error"
     },
     {
       "id": "openai-directory-feed",
@@ -823,5 +823,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-11T02:30:23.666040+08:00"
+  "checkedAt": "2026-12-11T02:45:23.388259+08:00"
 }
