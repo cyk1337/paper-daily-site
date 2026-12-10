@@ -396,6 +396,15 @@
       "detectedAt": "2026-12-11T03:15:24.468312+08:00",
       "kind": "new",
       "status": "reading-queued"
+    },
+    {
+      "id": "c257be236450c5d6402d",
+      "family": "aa",
+      "title": "Artificial Analysis · evaluation update",
+      "url": "https://artificialanalysis.ai/leaderboards/models",
+      "detectedAt": "2026-12-11T07:15:26.120946+08:00",
+      "kind": "changed",
+      "status": "structured-validated"
     }
   ],
   "checks": [
@@ -536,8 +545,8 @@
       "id": "aa",
       "family": "aa",
       "url": "https://artificialanalysis.ai/leaderboards/models",
-      "checkedAt": "2026-12-11T06:00:24.470043+08:00",
-      "status": "error"
+      "checkedAt": "2026-12-11T07:15:26.120946+08:00",
+      "status": "ok"
     },
     {
       "id": "openai-directory-feed",
@@ -967,5 +976,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-11T06:45:23.709442+08:00"
+  "checkedAt": "2026-12-11T07:15:26.120946+08:00"
 }
