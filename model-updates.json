@@ -768,21 +768,21 @@
       "id": "reflection-directory-hf",
       "family": "reflection",
       "url": "https://huggingface.co/api/models?author=reflection&sort=createdAt&direction=-1&limit=30",
-      "checkedAt": "2026-12-11T16:30:23.496772+08:00",
+      "checkedAt": "2026-12-12T04:30:24.065209+08:00",
       "status": "ok"
     },
     {
       "id": "glm-source-f1db7ce988",
       "family": "glm",
       "url": "https://z.ai/blog/glm-5.4",
-      "checkedAt": "2026-12-11T16:30:23.496772+08:00",
+      "checkedAt": "2026-12-12T04:30:24.065209+08:00",
       "status": "ok"
     },
     {
       "id": "llama-source-033e5603f4",
       "family": "llama",
       "url": "https://about.fb.com/news/2026/10/introducing-muse-wonder-models/",
-      "checkedAt": "2026-12-11T16:30:23.496772+08:00",
+      "checkedAt": "2026-12-12T04:30:24.065209+08:00",
       "status": "ok"
     },
     {
@@ -1122,5 +1122,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-12T04:15:24.393304+08:00"
+  "checkedAt": "2026-12-12T04:30:24.065209+08:00"
 }
