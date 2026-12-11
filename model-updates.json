@@ -1001,7 +1001,28 @@
       "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-0.9B/raw/main/README.md",
       "checkedAt": "2026-12-11T03:30:25.599716+08:00",
       "status": "ok"
+    },
+    {
+      "id": "discovered-7ece8811cec0",
+      "family": "gemini",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "checkedAt": "2026-12-11T11:30:26.684834+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-b2c90614b5e4",
+      "family": "gemini",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "checkedAt": "2026-12-11T11:30:26.684834+08:00",
+      "status": "error"
+    },
+    {
+      "id": "discovered-da98d010a0f8",
+      "family": "gemini",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "checkedAt": "2026-12-11T11:30:26.684834+08:00",
+      "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-11T11:15:26.346307+08:00"
+  "checkedAt": "2026-12-11T11:30:26.684834+08:00"
 }
