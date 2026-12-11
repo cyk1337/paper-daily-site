@@ -405,6 +405,33 @@
       "detectedAt": "2026-12-11T07:15:26.120946+08:00",
       "kind": "changed",
       "status": "structured-validated"
+    },
+    {
+      "id": "2667eed398f2e8f49324",
+      "family": "gemini",
+      "title": "New updates to SynthID Detector",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "detectedAt": "2026-12-11T11:15:26.346307+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "38413dd50f1419c8c8aa",
+      "family": "gemini",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "detectedAt": "2026-12-11T11:15:26.346307+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "e4e4a7329a458fec1538",
+      "family": "gemini",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "detectedAt": "2026-12-11T11:15:26.346307+08:00",
+      "kind": "new",
+      "status": "reading-queued"
     }
   ],
   "checks": [
@@ -566,7 +593,7 @@
       "id": "gemini-directory-feed",
       "family": "gemini",
       "url": "https://blog.google/technology/ai/rss/",
-      "checkedAt": "2026-12-10T23:15:23.510946+08:00",
+      "checkedAt": "2026-12-11T11:15:26.346307+08:00",
       "status": "ok"
     },
     {
@@ -976,5 +1003,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-11T11:04:38.103684+08:00"
+  "checkedAt": "2026-12-11T11:15:26.346307+08:00"
 }
