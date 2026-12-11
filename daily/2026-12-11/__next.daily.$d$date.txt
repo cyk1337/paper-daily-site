@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[7339756,["/paper-daily-site/_next/static/chunks/0ssypn4_gkcxi.js","/paper-daily-site/_next/static/chunks/0deou6gm~.1ym.js","/paper-daily-site/_next/static/chunks/0_ck2kt3uv6v8.js","/paper-daily-site/_next/static/chunks/0q30rjhmp-mu1.js","/paper-daily-site/_next/static/chunks/00.ltuxxr5w0p.js","/paper-daily-site/_next/static/chunks/172nhkg589yi7.js"],"default"]
+3:I[8837457,["/paper-daily-site/_next/static/chunks/0ssypn4_gkcxi.js","/paper-daily-site/_next/static/chunks/0deou6gm~.1ym.js","/paper-daily-site/_next/static/chunks/0_ck2kt3uv6v8.js","/paper-daily-site/_next/static/chunks/0q30rjhmp-mu1.js","/paper-daily-site/_next/static/chunks/00.ltuxxr5w0p.js","/paper-daily-site/_next/static/chunks/172nhkg589yi7.js"],"default"]
+4:[]
+0:{"rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"isPartial":false,"staleTime":300,"varyParams":"$W4","buildId":"gDFhu5zdgvBbcKS9e_s6D"}
