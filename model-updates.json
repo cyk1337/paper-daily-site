@@ -698,7 +698,7 @@
       "id": "reflection-directory-index",
       "family": "reflection",
       "url": "https://reflection.ai/blog",
-      "checkedAt": "2026-12-11T01:00:23.779881+08:00",
+      "checkedAt": "2026-12-11T13:00:26.769121+08:00",
       "status": "ok"
     },
     {
@@ -747,7 +747,7 @@
       "id": "reflection-source-943ea335ab",
       "family": "reflection",
       "url": "https://reflection.ai/blog/pretraining-beam2",
-      "checkedAt": "2026-12-11T01:00:23.779881+08:00",
+      "checkedAt": "2026-12-11T13:00:26.769121+08:00",
       "status": "ok"
     },
     {
@@ -1013,8 +1013,8 @@
       "id": "discovered-b2c90614b5e4",
       "family": "gemini",
       "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "checkedAt": "2026-12-11T11:30:26.684834+08:00",
-      "status": "error"
+      "checkedAt": "2026-12-11T12:45:24.921860+08:00",
+      "status": "ok"
     },
     {
       "id": "discovered-da98d010a0f8",
@@ -1024,5 +1024,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-11T12:15:26.744850+08:00"
+  "checkedAt": "2026-12-11T13:00:26.769121+08:00"
 }
