@@ -1097,23 +1097,30 @@
       "id": "discovered-262bf506e3e1",
       "family": "openai",
       "url": "https://openai.com/policies/au-privacy-information",
-      "checkedAt": "2026-12-11T15:45:23.346951+08:00",
+      "checkedAt": "2026-12-12T04:00:23.760572+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-4009cd96dd72",
       "family": "openai",
       "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "checkedAt": "2026-12-11T15:45:23.346951+08:00",
+      "checkedAt": "2026-12-12T04:00:23.760572+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-88ab0d834e14",
       "family": "claude",
       "url": "https://www.anthropic.com/news/risk-report-updates",
-      "checkedAt": "2026-12-11T15:45:23.346951+08:00",
+      "checkedAt": "2026-12-12T04:00:23.760572+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-e81222d19300",
+      "family": "openai",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "checkedAt": "2026-12-12T04:00:23.760572+08:00",
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-12T03:45:23.213375+08:00"
+  "checkedAt": "2026-12-12T04:00:23.760572+08:00"
 }
