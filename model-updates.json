@@ -1101,8 +1101,8 @@
       "id": "discovered-da98d010a0f8",
       "family": "gemini",
       "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-      "checkedAt": "2026-12-12T13:00:24.168654+08:00",
-      "status": "ok"
+      "checkedAt": "2026-12-13T01:00:24.364786+08:00",
+      "status": "error"
     },
     {
       "id": "discovered-2ffb2d4390ec",
@@ -1147,5 +1147,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-13T00:45:23.673751+08:00"
+  "checkedAt": "2026-12-13T01:00:24.364786+08:00"
 }
