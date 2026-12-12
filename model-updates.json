@@ -635,7 +635,7 @@
       "id": "aa",
       "family": "aa",
       "url": "https://artificialanalysis.ai/leaderboards/models",
-      "checkedAt": "2026-12-12T12:00:24.849475+08:00",
+      "checkedAt": "2026-12-12T13:15:23.259751+08:00",
       "status": "error"
     },
     {
@@ -677,7 +677,7 @@
       "id": "kimi-directory-index",
       "family": "kimi",
       "url": "https://www.kimi.com/blog",
-      "checkedAt": "2026-12-12T12:00:24.849475+08:00",
+      "checkedAt": "2026-12-12T13:15:23.259751+08:00",
       "status": "error"
     },
     {
@@ -698,7 +698,7 @@
       "id": "seed-directory-index",
       "family": "seed",
       "url": "https://seed.bytedance.com/en/blog",
-      "checkedAt": "2026-12-12T12:00:24.849475+08:00",
+      "checkedAt": "2026-12-12T13:15:23.259751+08:00",
       "status": "error"
     },
     {
@@ -726,14 +726,14 @@
       "id": "mistral-directory-index",
       "family": "mistral",
       "url": "https://mistral.ai/news",
-      "checkedAt": "2026-12-12T12:00:24.849475+08:00",
+      "checkedAt": "2026-12-12T13:15:23.259751+08:00",
       "status": "error"
     },
     {
       "id": "llama-directory-index",
       "family": "llama",
       "url": "https://about.fb.com/?s=Muse",
-      "checkedAt": "2026-12-12T12:00:24.849475+08:00",
+      "checkedAt": "2026-12-12T13:15:23.259751+08:00",
       "status": "error"
     },
     {
@@ -761,7 +761,7 @@
       "id": "reflection-directory-index",
       "family": "reflection",
       "url": "https://reflection.ai/blog",
-      "checkedAt": "2026-12-12T01:15:24.934565+08:00",
+      "checkedAt": "2026-12-12T13:30:24.560577+08:00",
       "status": "ok"
     },
     {
@@ -810,7 +810,7 @@
       "id": "reflection-source-943ea335ab",
       "family": "reflection",
       "url": "https://reflection.ai/blog/pretraining-beam2",
-      "checkedAt": "2026-12-12T01:15:24.934565+08:00",
+      "checkedAt": "2026-12-12T13:30:24.560577+08:00",
       "status": "ok"
     },
     {
@@ -1122,5 +1122,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-12T13:00:24.168654+08:00"
+  "checkedAt": "2026-12-12T13:30:24.560577+08:00"
 }
