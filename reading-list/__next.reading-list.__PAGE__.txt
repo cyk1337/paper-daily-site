@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 3:I[3897367,["/paper-daily-site/_next/static/chunks/0ssypn4_gkcxi.js","/paper-daily-site/_next/static/chunks/0deou6gm~.1ym.js","/paper-daily-site/_next/static/chunks/0_ck2kt3uv6v8.js","/paper-daily-site/_next/static/chunks/0q30rjhmp-mu1.js","/paper-daily-site/_next/static/chunks/00.ltuxxr5w0p.js","/paper-daily-site/_next/static/chunks/172nhkg589yi7.js"],"OutletBoundary"]
 4:"$Sreact.suspense"
-0:{"rsc":["$","$1","c",{"children":["$L2",null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"Atw9iU987Vebqz7SxIx9S"}
+0:{"rsc":["$","$1","c",{"children":["$L2",null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"LgyV2nQH3fLJrp_LwTusG"}
 5:null
 2:E{"digest":"NEXT_REDIRECT;replace;/favorites;307;"}

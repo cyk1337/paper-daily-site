@@ -495,6 +495,15 @@
       "detectedAt": "2026-12-12T03:45:23.213375+08:00",
       "kind": "changed",
       "status": "reading-queued"
+    },
+    {
+      "id": "17c65bf639e1fbc98f80",
+      "family": "aa",
+      "title": "Artificial Analysis · evaluation update",
+      "url": "https://artificialanalysis.ai/leaderboards/models",
+      "detectedAt": "2026-12-12T15:15:24.471581+08:00",
+      "kind": "changed",
+      "status": "structured-validated"
     }
   ],
   "checks": [
@@ -635,8 +644,8 @@
       "id": "aa",
       "family": "aa",
       "url": "https://artificialanalysis.ai/leaderboards/models",
-      "checkedAt": "2026-12-12T14:15:23.821775+08:00",
-      "status": "error"
+      "checkedAt": "2026-12-12T15:15:24.471581+08:00",
+      "status": "ok"
     },
     {
       "id": "openai-directory-feed",
@@ -677,7 +686,7 @@
       "id": "kimi-directory-index",
       "family": "kimi",
       "url": "https://www.kimi.com/blog",
-      "checkedAt": "2026-12-12T14:15:23.821775+08:00",
+      "checkedAt": "2026-12-12T15:15:24.471581+08:00",
       "status": "error"
     },
     {
@@ -698,7 +707,7 @@
       "id": "seed-directory-index",
       "family": "seed",
       "url": "https://seed.bytedance.com/en/blog",
-      "checkedAt": "2026-12-12T14:15:23.821775+08:00",
+      "checkedAt": "2026-12-12T15:15:24.471581+08:00",
       "status": "error"
     },
     {
@@ -726,14 +735,14 @@
       "id": "mistral-directory-index",
       "family": "mistral",
       "url": "https://mistral.ai/news",
-      "checkedAt": "2026-12-12T14:15:23.821775+08:00",
+      "checkedAt": "2026-12-12T15:15:24.471581+08:00",
       "status": "error"
     },
     {
       "id": "llama-directory-index",
       "family": "llama",
       "url": "https://about.fb.com/?s=Muse",
-      "checkedAt": "2026-12-12T14:15:23.821775+08:00",
+      "checkedAt": "2026-12-12T15:15:24.471581+08:00",
       "status": "error"
     },
     {
@@ -1069,8 +1078,8 @@
       "id": "discovered-7ece8811cec0",
       "family": "gemini",
       "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "checkedAt": "2026-12-12T14:15:23.821775+08:00",
-      "status": "error"
+      "checkedAt": "2026-12-12T15:15:24.471581+08:00",
+      "status": "ok"
     },
     {
       "id": "discovered-b2c90614b5e4",
@@ -1122,5 +1131,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-12T15:00:25.892686+08:00"
+  "checkedAt": "2026-12-12T15:15:24.471581+08:00"
 }
