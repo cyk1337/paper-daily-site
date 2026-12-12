@@ -656,8 +656,8 @@
       "id": "gemini-directory-feed",
       "family": "gemini",
       "url": "https://blog.google/technology/ai/rss/",
-      "checkedAt": "2026-12-12T13:45:24.455723+08:00",
-      "status": "error"
+      "checkedAt": "2026-12-12T14:45:25.389852+08:00",
+      "status": "ok"
     },
     {
       "id": "qwen-directory-qwen",
@@ -1090,8 +1090,8 @@
       "id": "discovered-2ffb2d4390ec",
       "family": "gemini",
       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-      "checkedAt": "2026-12-12T14:00:23.887244+08:00",
-      "status": "error"
+      "checkedAt": "2026-12-12T15:00:25.892686+08:00",
+      "status": "ok"
     },
     {
       "id": "discovered-262bf506e3e1",
@@ -1122,5 +1122,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-12T14:15:23.821775+08:00"
+  "checkedAt": "2026-12-12T15:00:25.892686+08:00"
 }
