@@ -613,7 +613,7 @@
       "id": "gemini-source-be0aed2f51",
       "family": "gemini",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
-      "checkedAt": "2026-12-13T05:15:22.183447+08:00",
+      "checkedAt": "2026-12-13T17:15:23.138511+08:00",
       "status": "ok"
     },
     {
@@ -704,7 +704,7 @@
       "id": "kimi-directory-index",
       "family": "kimi",
       "url": "https://www.kimi.com/blog",
-      "checkedAt": "2026-12-13T15:45:24.145836+08:00",
+      "checkedAt": "2026-12-13T17:00:23.744616+08:00",
       "status": "error"
     },
     {
@@ -725,7 +725,7 @@
       "id": "seed-directory-index",
       "family": "seed",
       "url": "https://seed.bytedance.com/en/blog",
-      "checkedAt": "2026-12-13T15:45:24.145836+08:00",
+      "checkedAt": "2026-12-13T17:00:23.744616+08:00",
       "status": "error"
     },
     {
@@ -753,14 +753,14 @@
       "id": "mistral-directory-index",
       "family": "mistral",
       "url": "https://mistral.ai/news",
-      "checkedAt": "2026-12-13T15:45:24.145836+08:00",
+      "checkedAt": "2026-12-13T17:00:23.744616+08:00",
       "status": "error"
     },
     {
       "id": "llama-directory-index",
       "family": "llama",
       "url": "https://about.fb.com/?s=Muse",
-      "checkedAt": "2026-12-13T15:45:24.145836+08:00",
+      "checkedAt": "2026-12-13T17:00:23.744616+08:00",
       "status": "error"
     },
     {
@@ -1156,5 +1156,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-13T16:45:23.105432+08:00"
+  "checkedAt": "2026-12-13T17:15:23.138511+08:00"
 }
