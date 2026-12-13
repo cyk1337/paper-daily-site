@@ -662,8 +662,8 @@
       "id": "aa",
       "family": "aa",
       "url": "https://artificialanalysis.ai/leaderboards/models",
-      "checkedAt": "2026-12-13T05:45:23.233616+08:00",
-      "status": "ok"
+      "checkedAt": "2026-12-13T17:45:24.048705+08:00",
+      "status": "error"
     },
     {
       "id": "openai-directory-feed",
@@ -1096,8 +1096,8 @@
       "id": "discovered-7ece8811cec0",
       "family": "gemini",
       "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "checkedAt": "2026-12-13T16:45:23.105432+08:00",
-      "status": "error"
+      "checkedAt": "2026-12-13T17:45:24.048705+08:00",
+      "status": "ok"
     },
     {
       "id": "discovered-b2c90614b5e4",
@@ -1156,5 +1156,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-13T17:15:23.138511+08:00"
+  "checkedAt": "2026-12-13T17:45:24.048705+08:00"
 }
