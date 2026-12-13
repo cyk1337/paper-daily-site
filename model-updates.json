@@ -795,21 +795,21 @@
       "id": "reflection-directory-hf",
       "family": "reflection",
       "url": "https://huggingface.co/api/models?author=reflection&sort=createdAt&direction=-1&limit=30",
-      "checkedAt": "2026-12-13T04:30:24.823547+08:00",
+      "checkedAt": "2026-12-13T16:45:23.105432+08:00",
       "status": "ok"
     },
     {
       "id": "glm-source-f1db7ce988",
       "family": "glm",
       "url": "https://z.ai/blog/glm-5.4",
-      "checkedAt": "2026-12-13T04:30:24.823547+08:00",
+      "checkedAt": "2026-12-13T16:45:23.105432+08:00",
       "status": "ok"
     },
     {
       "id": "llama-source-033e5603f4",
       "family": "llama",
       "url": "https://about.fb.com/news/2026/10/introducing-muse-wonder-models/",
-      "checkedAt": "2026-12-13T04:30:24.823547+08:00",
+      "checkedAt": "2026-12-13T16:45:23.105432+08:00",
       "status": "ok"
     },
     {
@@ -1096,7 +1096,7 @@
       "id": "discovered-7ece8811cec0",
       "family": "gemini",
       "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "checkedAt": "2026-12-13T15:30:23.893614+08:00",
+      "checkedAt": "2026-12-13T16:45:23.105432+08:00",
       "status": "error"
     },
     {
@@ -1117,8 +1117,8 @@
       "id": "discovered-2ffb2d4390ec",
       "family": "gemini",
       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-      "checkedAt": "2026-12-13T15:30:23.893614+08:00",
-      "status": "error"
+      "checkedAt": "2026-12-13T16:45:23.105432+08:00",
+      "status": "ok"
     },
     {
       "id": "discovered-262bf506e3e1",
@@ -1156,5 +1156,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-13T16:30:22.352767+08:00"
+  "checkedAt": "2026-12-13T16:45:23.105432+08:00"
 }
