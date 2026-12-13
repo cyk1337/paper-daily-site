@@ -1103,14 +1103,14 @@
       "id": "discovered-b2c90614b5e4",
       "family": "gemini",
       "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "checkedAt": "2026-12-13T02:15:23.845852+08:00",
+      "checkedAt": "2026-12-13T14:30:22.177430+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-da98d010a0f8",
       "family": "gemini",
       "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-      "checkedAt": "2026-12-13T02:15:23.845852+08:00",
+      "checkedAt": "2026-12-13T14:30:22.177430+08:00",
       "status": "ok"
     },
     {
@@ -1156,5 +1156,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-13T13:45:22.812380+08:00"
+  "checkedAt": "2026-12-13T14:30:22.177430+08:00"
 }
