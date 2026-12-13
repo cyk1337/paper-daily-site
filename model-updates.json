@@ -713,7 +713,7 @@
       "id": "kimi-directory-index",
       "family": "kimi",
       "url": "https://www.kimi.com/blog",
-      "checkedAt": "2026-12-14T03:30:23.490765+08:00",
+      "checkedAt": "2026-12-14T04:30:24.322141+08:00",
       "status": "error"
     },
     {
@@ -734,7 +734,7 @@
       "id": "seed-directory-index",
       "family": "seed",
       "url": "https://seed.bytedance.com/en/blog",
-      "checkedAt": "2026-12-14T03:30:23.490765+08:00",
+      "checkedAt": "2026-12-14T04:30:24.322141+08:00",
       "status": "error"
     },
     {
@@ -762,14 +762,14 @@
       "id": "mistral-directory-index",
       "family": "mistral",
       "url": "https://mistral.ai/news",
-      "checkedAt": "2026-12-14T03:30:23.490765+08:00",
+      "checkedAt": "2026-12-14T04:30:24.322141+08:00",
       "status": "error"
     },
     {
       "id": "llama-directory-index",
       "family": "llama",
       "url": "https://about.fb.com/?s=Muse",
-      "checkedAt": "2026-12-14T03:30:23.490765+08:00",
+      "checkedAt": "2026-12-14T04:30:24.322141+08:00",
       "status": "error"
     },
     {
@@ -1133,37 +1133,37 @@
       "id": "discovered-262bf506e3e1",
       "family": "openai",
       "url": "https://openai.com/policies/au-privacy-information",
-      "checkedAt": "2026-12-13T16:30:22.352767+08:00",
+      "checkedAt": "2026-12-14T04:30:24.322141+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-4009cd96dd72",
       "family": "openai",
       "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "checkedAt": "2026-12-13T16:30:22.352767+08:00",
+      "checkedAt": "2026-12-14T04:30:24.322141+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-88ab0d834e14",
       "family": "claude",
       "url": "https://www.anthropic.com/news/risk-report-updates",
-      "checkedAt": "2026-12-13T16:30:22.352767+08:00",
+      "checkedAt": "2026-12-14T04:30:24.322141+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-e81222d19300",
       "family": "openai",
       "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "checkedAt": "2026-12-13T16:30:22.352767+08:00",
+      "checkedAt": "2026-12-14T04:30:24.322141+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-c530ccf18939",
       "family": "openai",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "checkedAt": "2026-12-13T16:30:22.352767+08:00",
+      "checkedAt": "2026-12-14T04:30:24.322141+08:00",
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-14T04:15:25.326335+08:00"
+  "checkedAt": "2026-12-14T04:30:24.322141+08:00"
 }
