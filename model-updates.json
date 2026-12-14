@@ -615,8 +615,8 @@
       "id": "gemini-source-6825ae5281",
       "family": "gemini",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
-      "checkedAt": "2026-12-14T09:45:22.674321+08:00",
-      "status": "error"
+      "checkedAt": "2026-12-14T10:45:22.929765+08:00",
+      "status": "ok"
     },
     {
       "id": "gemini-source-be0aed2f51",
@@ -671,8 +671,8 @@
       "id": "aa",
       "family": "aa",
       "url": "https://artificialanalysis.ai/leaderboards/models",
-      "checkedAt": "2026-12-13T22:30:22.791372+08:00",
-      "status": "ok"
+      "checkedAt": "2026-12-14T10:45:22.929765+08:00",
+      "status": "error"
     },
     {
       "id": "openai-directory-feed",
@@ -1165,5 +1165,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-14T10:16:27.712124+08:00"
+  "checkedAt": "2026-12-14T10:45:22.929765+08:00"
 }
