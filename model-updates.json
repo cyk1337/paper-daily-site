@@ -1301,7 +1301,7 @@
       "id": "aa",
       "family": "aa",
       "url": "https://artificialanalysis.ai/leaderboards/models",
-      "checkedAt": "2026-12-22T03:15:02.365104+08:00",
+      "checkedAt": "2026-12-22T04:30:02.048402+08:00",
       "status": "error"
     },
     {
@@ -1343,7 +1343,7 @@
       "id": "kimi-directory-index",
       "family": "kimi",
       "url": "https://www.kimi.com/blog",
-      "checkedAt": "2026-12-22T03:15:02.365104+08:00",
+      "checkedAt": "2026-12-22T04:30:02.048402+08:00",
       "status": "error"
     },
     {
@@ -1364,7 +1364,7 @@
       "id": "seed-directory-index",
       "family": "seed",
       "url": "https://seed.bytedance.com/en/blog",
-      "checkedAt": "2026-12-22T03:15:02.365104+08:00",
+      "checkedAt": "2026-12-22T04:30:02.048402+08:00",
       "status": "error"
     },
     {
@@ -1378,7 +1378,7 @@
       "id": "hunyuan-directory-hf",
       "family": "hunyuan",
       "url": "https://huggingface.co/api/models?author=tencent&sort=createdAt&direction=-1&limit=30",
-      "checkedAt": "2026-12-22T03:15:02.365104+08:00",
+      "checkedAt": "2026-12-22T04:30:02.048402+08:00",
       "status": "ok"
     },
     {
@@ -1392,14 +1392,14 @@
       "id": "mistral-directory-index",
       "family": "mistral",
       "url": "https://mistral.ai/news",
-      "checkedAt": "2026-12-22T03:15:02.365104+08:00",
+      "checkedAt": "2026-12-22T04:30:02.048402+08:00",
       "status": "error"
     },
     {
       "id": "llama-directory-index",
       "family": "llama",
       "url": "https://about.fb.com/?s=Muse",
-      "checkedAt": "2026-12-22T03:15:02.365104+08:00",
+      "checkedAt": "2026-12-22T04:30:02.048402+08:00",
       "status": "error"
     },
     {
@@ -2094,7 +2094,21 @@
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "checkedAt": "2026-12-21T19:15:02.131820+08:00",
       "status": "ok"
+    },
+    {
+      "id": "discovered-d433c7cf24b9",
+      "family": "reflection",
+      "url": "https://reflection.ai/blog/beam2-base-access",
+      "checkedAt": "2026-12-22T04:30:02.048402+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-c1ba2ca71368",
+      "family": "reflection",
+      "url": "https://reflection.ai/blog/laser-investigate",
+      "checkedAt": "2026-12-22T04:30:02.048402+08:00",
+      "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-22T04:15:02.254950+08:00"
+  "checkedAt": "2026-12-22T04:30:02.048402+08:00"
 }
