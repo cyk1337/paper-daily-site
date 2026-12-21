@@ -1246,7 +1246,7 @@
       "id": "hunyuan-source-18dbb86eee",
       "family": "hunyuan",
       "url": "https://huggingface.co/tencent/Hy4/raw/main/README.md",
-      "checkedAt": "2026-12-21T08:00:01.950071+08:00",
+      "checkedAt": "2026-12-21T20:00:02.647918+08:00",
       "status": "ok"
     },
     {
@@ -1379,8 +1379,8 @@
       "id": "seed-directory-hf",
       "family": "seed",
       "url": "https://huggingface.co/api/models?author=ByteDance-Seed&sort=createdAt&direction=-1&limit=30",
-      "checkedAt": "2026-12-21T08:00:01.950071+08:00",
-      "status": "ok"
+      "checkedAt": "2026-12-21T20:00:02.647918+08:00",
+      "status": "error"
     },
     {
       "id": "mistral-directory-hf",
@@ -2069,5 +2069,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-21T19:30:02.693100+08:00"
+  "checkedAt": "2026-12-21T20:00:02.647918+08:00"
 }
