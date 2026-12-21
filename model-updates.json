@@ -1134,6 +1134,33 @@
       "detectedAt": "2026-12-20T06:45:02.718709+08:00",
       "kind": "changed",
       "status": "reading-queued"
+    },
+    {
+      "id": "05911d02d08a95bd1cd2",
+      "family": "reflection",
+      "title": "Announcing trusted customer access to the Beam 2.0 Base model",
+      "url": "https://reflection.ai/blog/beam2-base-access",
+      "detectedAt": "2026-12-22T04:15:02.254950+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "cd6c3bca15aba73d15d2",
+      "family": "reflection",
+      "title": "Introducing Laser Investigate: Cyber incident analysis and answers in minutes",
+      "url": "https://reflection.ai/blog/laser-investigate",
+      "detectedAt": "2026-12-22T04:15:02.254950+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "d71e33604f71ac2768f4",
+      "family": "reflection",
+      "title": "Pretraining Beam 2.0",
+      "url": "https://reflection.ai/blog/pretraining-beam2",
+      "detectedAt": "2026-12-22T04:15:02.254950+08:00",
+      "kind": "changed",
+      "status": "reading-queued"
     }
   ],
   "checks": [
@@ -1400,7 +1427,7 @@
       "id": "reflection-directory-index",
       "family": "reflection",
       "url": "https://reflection.ai/blog",
-      "checkedAt": "2026-12-21T16:11:10.992047+08:00",
+      "checkedAt": "2026-12-22T04:15:02.254950+08:00",
       "status": "ok"
     },
     {
@@ -1449,7 +1476,7 @@
       "id": "reflection-source-943ea335ab",
       "family": "reflection",
       "url": "https://reflection.ai/blog/pretraining-beam2",
-      "checkedAt": "2026-12-21T16:11:10.992047+08:00",
+      "checkedAt": "2026-12-22T04:15:02.254950+08:00",
       "status": "ok"
     },
     {
@@ -2069,5 +2096,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-22T03:45:02.425041+08:00"
+  "checkedAt": "2026-12-22T04:15:02.254950+08:00"
 }
