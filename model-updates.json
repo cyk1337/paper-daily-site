@@ -576,6 +576,564 @@
       "detectedAt": "2026-12-14T16:30:26.359700+08:00",
       "kind": "changed",
       "status": "reading-queued"
+    },
+    {
+      "id": "356860ef1eebb74ea540",
+      "family": "reflection",
+      "title": "Building and scaling Beam 1.0's RL infrastructure with Ray",
+      "url": "https://reflection.ai/blog/scaling-beam-RL-infra-ray",
+      "detectedAt": "2026-12-15T02:15:21.898584+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "1bdbaffe7647ebf8011d",
+      "family": "reflection",
+      "title": "Pretraining Beam 2.0",
+      "url": "https://reflection.ai/blog/pretraining-beam2",
+      "detectedAt": "2026-12-15T02:15:21.898584+08:00",
+      "kind": "changed",
+      "status": "reading-queued"
+    },
+    {
+      "id": "172d8d0a370833adb715",
+      "family": "openai",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "detectedAt": "2026-12-15T04:45:21.739336+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "6587b70cfeb0fa7708b8",
+      "family": "openai",
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "detectedAt": "2026-12-15T04:45:21.739336+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "d80ad33af1b2d385d5fb",
+      "family": "openai",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "detectedAt": "2026-12-15T04:45:21.739336+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "02b9ebbd04060676f997",
+      "family": "deepseek",
+      "title": "DeepSeek-V4.1-Flash-1214",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/raw/main/README.md",
+      "detectedAt": "2026-12-15T04:45:21.739336+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "3cf80713d22b96c273c0",
+      "family": "deepseek",
+      "title": "Models & Pricing",
+      "url": "https://api-docs.deepseek.com/quick_start/pricing",
+      "detectedAt": "2026-12-15T04:45:21.739336+08:00",
+      "kind": "changed",
+      "status": "reading-queued"
+    },
+    {
+      "id": "50fced47d436f796ee59",
+      "family": "openai",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "detectedAt": "2026-12-15T17:00:02.610421+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "c2f0b3474ca6478997a4",
+      "family": "openai",
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "detectedAt": "2026-12-15T17:00:02.610421+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "7c9fecf1dbbbf8a6aeca",
+      "family": "openai",
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "detectedAt": "2026-12-15T17:00:02.610421+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "4517382f155925ab736f",
+      "family": "openai",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "detectedAt": "2026-12-15T17:00:02.610421+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "36578381769d9418f42b",
+      "family": "grok",
+      "title": "Introducing Grok 4.7",
+      "url": "https://x.ai/news/grok-4-7",
+      "detectedAt": "2026-12-15T17:00:02.610421+08:00",
+      "kind": "changed",
+      "status": "reading-queued"
+    },
+    {
+      "id": "010d274df2c0f15cbdf8",
+      "family": "grok",
+      "title": "Release notes",
+      "url": "https://docs.x.ai/developers/release-notes",
+      "detectedAt": "2026-12-15T17:00:02.610421+08:00",
+      "kind": "changed",
+      "status": "reading-queued"
+    },
+    {
+      "id": "2b905e12db9ed42eb1f6",
+      "family": "openai",
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "detectedAt": "2026-12-15T17:15:02.648035+08:00",
+      "kind": "changed",
+      "status": "reading-queued"
+    },
+    {
+      "id": "b0463583ac7d400a1739",
+      "family": "openai",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "detectedAt": "2026-12-16T05:15:02.077585+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "efbaabe84d00ace51b6e",
+      "family": "openai",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "detectedAt": "2026-12-16T05:15:02.077585+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "33ce46492d7afbea1574",
+      "family": "openai",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "detectedAt": "2026-12-16T05:15:02.077585+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "fa01142980217d756e6a",
+      "family": "openai",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "detectedAt": "2026-12-16T05:15:02.077585+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "78ca846bda327a0f7374",
+      "family": "claude",
+      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "detectedAt": "2026-12-16T05:15:02.077585+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "79722e5b1f9f6cbaa10c",
+      "family": "gemini",
+      "title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "detectedAt": "2026-12-16T08:30:02.035193+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "6415542bba695ca09c5c",
+      "family": "gemini",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "detectedAt": "2026-12-16T08:30:02.035193+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "8f0ca829fc9e6d9cd54d",
+      "family": "gemini",
+      "title": "How scientists really use AI, according to new data",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "detectedAt": "2026-12-16T08:30:02.035193+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "8eb6c41ea96d5962c560",
+      "family": "gemini",
+      "title": "3 things we learned from 60 million AI interactions",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "detectedAt": "2026-12-16T08:30:02.035193+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "703f60463d131b8d5490",
+      "family": "claude",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "detectedAt": "2026-12-16T17:30:02.070476+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "81b8d44926111e3d5571",
+      "family": "minimax",
+      "title": "Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale",
+      "url": "https://www.minimax.io/blog/m4-rl-mopd",
+      "detectedAt": "2026-12-16T17:30:02.070476+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "f9119abfe863a97a8b91",
+      "family": "claude",
+      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "detectedAt": "2026-12-16T17:30:02.070476+08:00",
+      "kind": "changed",
+      "status": "reading-queued"
+    },
+    {
+      "id": "55551fe654c2bad93fba",
+      "family": "openai",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "detectedAt": "2026-12-17T05:30:02.499733+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "08c4dd41009f4f853381",
+      "family": "openai",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "detectedAt": "2026-12-17T05:30:02.499733+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "92cf7518025c27278eef",
+      "family": "claude",
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "detectedAt": "2026-12-17T05:30:02.499733+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "eea1acf6e4db0a1ae427",
+      "family": "claude",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "detectedAt": "2026-12-17T06:00:02.497169+08:00",
+      "kind": "changed",
+      "status": "reading-queued"
+    },
+    {
+      "id": "9c506ac6adaca84e2407",
+      "family": "gemini",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "detectedAt": "2026-12-17T09:00:01.847296+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "0cb8f31a564bf7bfbfce",
+      "family": "openai",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "detectedAt": "2026-12-17T17:30:02.757195+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "419035d6a2aaca4a514b",
+      "family": "claude",
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "detectedAt": "2026-12-17T17:45:02.580342+08:00",
+      "kind": "changed",
+      "status": "reading-queued"
+    },
+    {
+      "id": "c53ebe018a355d8efbee",
+      "family": "minimax",
+      "title": "Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale",
+      "url": "https://www.minimax.io/blog/m4-rl-mopd",
+      "detectedAt": "2026-12-17T18:15:02.079276+08:00",
+      "kind": "changed",
+      "status": "reading-queued"
+    },
+    {
+      "id": "10105b023d0dafc3963f",
+      "family": "openai",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "detectedAt": "2026-12-18T05:45:02.482615+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "5bf04e116e2b6a9b630a",
+      "family": "mistral",
+      "title": "Mistral 5 Nano - NemoChonk 95B (Preview)",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/raw/main/README.md",
+      "detectedAt": "2026-12-18T05:45:02.482615+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "e60ff45e54d5c7a4767d",
+      "family": "mistral",
+      "title": "Mistral 5 Flash Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/raw/main/README.md",
+      "detectedAt": "2026-12-18T05:45:02.482615+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "dbf49a2c8695beb7b4af",
+      "family": "grok",
+      "title": "Release notes",
+      "url": "https://docs.x.ai/developers/release-notes",
+      "detectedAt": "2026-12-18T05:45:02.482615+08:00",
+      "kind": "changed",
+      "status": "reading-queued"
+    },
+    {
+      "id": "7f80acb6502fe7f386c7",
+      "family": "gemini",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "detectedAt": "2026-12-18T09:00:02.602299+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "de1f710d87c7c3421e73",
+      "family": "gemini",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "detectedAt": "2026-12-18T09:00:02.602299+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "fdf24e49944a5075944f",
+      "family": "gemini",
+      "title": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "detectedAt": "2026-12-18T09:00:02.602299+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "15dcc5a1aead49a3be5c",
+      "family": "hunyuan",
+      "title": "raw",
+      "url": "https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8/raw/main/README.md",
+      "detectedAt": "2026-12-18T14:30:02.772697+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "5d6abee7e4e8e9436e55",
+      "family": "mistral",
+      "title": "Mistral 5 Nano - NemoChonk 95B (Preview)",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/raw/main/README.md",
+      "detectedAt": "2026-12-18T18:00:02.434099+08:00",
+      "kind": "changed",
+      "status": "reading-queued"
+    },
+    {
+      "id": "3da176395091f1e8ae15",
+      "family": "mistral",
+      "title": "Mistral 5 Flash Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/raw/main/README.md",
+      "detectedAt": "2026-12-18T18:00:02.434099+08:00",
+      "kind": "changed",
+      "status": "reading-queued"
+    },
+    {
+      "id": "82602385e4e0cef589ea",
+      "family": "hunyuan",
+      "title": "raw",
+      "url": "https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8/raw/main/README.md",
+      "detectedAt": "2026-12-19T03:00:01.815499+08:00",
+      "kind": "changed",
+      "status": "reading-queued"
+    },
+    {
+      "id": "d7613c8bb96d18c50793",
+      "family": "reflection",
+      "title": "Post-train Beam 1.0 on your own codebase",
+      "url": "https://reflection.ai/blog/customize-beam-codebase",
+      "detectedAt": "2026-12-19T03:30:02.377099+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "6f89445549cb79abe9d0",
+      "family": "reflection",
+      "title": "Customizing a 501B model on one training node",
+      "url": "https://reflection.ai/blog/customizing-a-501b-model-on-one-training-node",
+      "detectedAt": "2026-12-19T03:30:02.377099+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "663bec060e5c2fa6696c",
+      "family": "reflection",
+      "title": "Pretraining Beam 2.0",
+      "url": "https://reflection.ai/blog/pretraining-beam2",
+      "detectedAt": "2026-12-19T03:30:02.377099+08:00",
+      "kind": "changed",
+      "status": "reading-queued"
+    },
+    {
+      "id": "ef908632563cb3043f5e",
+      "family": "openai",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "detectedAt": "2026-12-19T06:15:02.175779+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "18ab4db888d8aa55f289",
+      "family": "openai",
+      "title": "How we built b u i l t verb → interface Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "detectedAt": "2026-12-19T06:15:02.175779+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "2044c3075c14491b9a2f",
+      "family": "openai",
+      "title": "Introducing GPT‑Live‑1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "detectedAt": "2026-12-19T06:15:02.175779+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "5a1dd8c150c05636176b",
+      "family": "openai",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "detectedAt": "2026-12-19T06:15:02.175779+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "2826cf14c1ccd105d448",
+      "family": "mistral",
+      "title": "Mistral 5 Nano - NemoChonk 95B (Preview)",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/raw/main/README.md",
+      "detectedAt": "2026-12-19T06:15:02.175779+08:00",
+      "kind": "changed",
+      "status": "reading-queued"
+    },
+    {
+      "id": "a3708f183614baced4f6",
+      "family": "mistral",
+      "title": "Mistral 5 Flash Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/raw/main/README.md",
+      "detectedAt": "2026-12-19T06:15:02.175779+08:00",
+      "kind": "changed",
+      "status": "reading-queued"
+    },
+    {
+      "id": "ad78e3b9e5ed9f1dab01",
+      "family": "llama",
+      "title": "Introducing Muse Wonder and Muse Wonder Full: Frontier Models for Agents",
+      "url": "https://about.fb.com/news/2026/10/introducing-muse-wonder-models/",
+      "detectedAt": "2026-12-19T06:45:02.232586+08:00",
+      "kind": "changed",
+      "status": "reading-queued"
+    },
+    {
+      "id": "1d71cdd1652c29fc58c2",
+      "family": "gemini",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "detectedAt": "2026-12-19T10:30:01.990726+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "e084433773fd43442b93",
+      "family": "openai",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "detectedAt": "2026-12-19T18:15:02.291404+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "c6649c89c383242fe756",
+      "family": "openai",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "detectedAt": "2026-12-19T18:15:02.291404+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "4e3c3027b7515296a7e4",
+      "family": "openai",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "detectedAt": "2026-12-19T18:15:02.291404+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "452187f85383d5f29029",
+      "family": "claude",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "detectedAt": "2026-12-19T18:15:02.291404+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "cfd2ef764259f40d63fc",
+      "family": "claude",
+      "title": "Claude Fable 5.2 and Mythos 5.2",
+      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "detectedAt": "2026-12-19T18:15:02.291404+08:00",
+      "kind": "changed",
+      "status": "reading-queued"
+    },
+    {
+      "id": "d7b1d5fb5b9c83a0bf62",
+      "family": "claude",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "detectedAt": "2026-12-20T06:45:02.718709+08:00",
+      "kind": "changed",
+      "status": "reading-queued"
     }
   ],
   "checks": [
@@ -583,28 +1141,28 @@
       "id": "qwen-source-756563a414",
       "family": "qwen",
       "url": "https://qwen.ai/blog?id=qwen4-max",
-      "checkedAt": "2026-12-14T16:30:26.359700+08:00",
+      "checkedAt": "2026-12-21T06:30:02.719747+08:00",
       "status": "ok"
     },
     {
       "id": "deepseek-source-802b1a68e3",
       "family": "deepseek",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/resolve/main/DeepSeek_V41_Tech_Report.pdf",
-      "checkedAt": "2026-12-14T16:30:26.359700+08:00",
+      "checkedAt": "2026-12-21T06:30:02.719747+08:00",
       "status": "ok"
     },
     {
       "id": "deepseek-source-8eb12065b9",
       "family": "deepseek",
       "url": "https://api-docs.deepseek.com/quick_start/pricing",
-      "checkedAt": "2026-12-14T16:30:26.359700+08:00",
+      "checkedAt": "2026-12-21T06:30:02.719747+08:00",
       "status": "ok"
     },
     {
       "id": "kimi-source-888768b21d",
       "family": "kimi",
       "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro/raw/main/README.md",
-      "checkedAt": "2026-12-14T16:30:26.359700+08:00",
+      "checkedAt": "2026-12-21T06:30:02.719747+08:00",
       "status": "ok"
     },
     {
@@ -625,84 +1183,84 @@
       "id": "minimax-source-f788f048a7",
       "family": "minimax",
       "url": "https://raw.githubusercontent.com/MiniMax-AI/MiniMax-M4/main/docs/MiniMax_M4_Technical_Report.pdf",
-      "checkedAt": "2026-12-14T16:30:26.359700+08:00",
+      "checkedAt": "2026-12-21T06:30:02.719747+08:00",
       "status": "ok"
     },
     {
       "id": "minimax-source-80cba603e0",
       "family": "minimax",
       "url": "https://www.minimax.io/blog/m4",
-      "checkedAt": "2026-12-14T16:30:26.359700+08:00",
+      "checkedAt": "2026-12-21T06:30:02.719747+08:00",
       "status": "ok"
     },
     {
       "id": "seed-source-3dca707bb3",
       "family": "seed",
       "url": "https://seed.bytedance.com/en/blog/seed2-1-officially-released-advancing-ai-productivity",
-      "checkedAt": "2026-12-14T16:30:26.359700+08:00",
+      "checkedAt": "2026-12-21T06:30:02.719747+08:00",
       "status": "ok"
     },
     {
       "id": "openai-source-8f6af8c44a",
       "family": "openai",
       "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-      "checkedAt": "2026-12-14T16:30:26.359700+08:00",
+      "checkedAt": "2026-12-21T06:30:02.719747+08:00",
       "status": "ok"
     },
     {
       "id": "claude-source-a989f15820",
       "family": "claude",
       "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-      "checkedAt": "2026-12-14T16:30:26.359700+08:00",
+      "checkedAt": "2026-12-21T06:30:02.719747+08:00",
       "status": "ok"
     },
     {
       "id": "gemini-source-6825ae5281",
       "family": "gemini",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
-      "checkedAt": "2026-12-14T23:00:21.473445+08:00",
+      "checkedAt": "2026-12-21T15:30:02.547525+08:00",
       "status": "ok"
     },
     {
       "id": "gemini-source-be0aed2f51",
       "family": "gemini",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
-      "checkedAt": "2026-12-14T17:30:24.376435+08:00",
-      "status": "ok"
+      "checkedAt": "2026-12-21T15:30:02.547525+08:00",
+      "status": "error"
     },
     {
       "id": "grok-source-39b901174b",
       "family": "grok",
       "url": "https://x.ai/news/grok-4-7",
-      "checkedAt": "2026-12-14T16:30:26.359700+08:00",
+      "checkedAt": "2026-12-21T06:30:02.719747+08:00",
       "status": "ok"
     },
     {
       "id": "grok-source-2b950d5a74",
       "family": "grok",
       "url": "https://docs.x.ai/developers/release-notes",
-      "checkedAt": "2026-12-14T16:30:26.359700+08:00",
+      "checkedAt": "2026-12-21T06:30:02.719747+08:00",
       "status": "ok"
     },
     {
       "id": "hunyuan-source-18dbb86eee",
       "family": "hunyuan",
       "url": "https://huggingface.co/tencent/Hy4/raw/main/README.md",
-      "checkedAt": "2026-12-14T16:30:26.359700+08:00",
+      "checkedAt": "2026-12-21T08:00:01.950071+08:00",
       "status": "ok"
     },
     {
       "id": "ernie-source-8c9643fa13",
       "family": "ernie",
       "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview/raw/main/README.md",
-      "checkedAt": "2026-12-14T16:30:26.359700+08:00",
+      "checkedAt": "2026-12-21T06:30:02.719747+08:00",
       "status": "ok"
     },
     {
       "id": "mistral-source-593d922e13",
       "family": "mistral",
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/raw/main/README.md",
-      "checkedAt": "2026-12-14T16:30:26.359700+08:00",
+      "checkedAt": "2026-12-21T06:30:02.719747+08:00",
       "status": "ok"
     },
     {
@@ -716,154 +1274,154 @@
       "id": "aa",
       "family": "aa",
       "url": "https://artificialanalysis.ai/leaderboards/models",
-      "checkedAt": "2026-12-14T22:45:22.509230+08:00",
+      "checkedAt": "2026-12-21T16:15:02.135137+08:00",
       "status": "error"
     },
     {
       "id": "openai-directory-feed",
       "family": "openai",
       "url": "https://openai.com/news/rss.xml",
-      "checkedAt": "2026-12-14T16:30:26.359700+08:00",
+      "checkedAt": "2026-12-21T06:30:02.719747+08:00",
       "status": "ok"
     },
     {
       "id": "claude-directory-index",
       "family": "claude",
       "url": "https://www.anthropic.com/news",
-      "checkedAt": "2026-12-14T16:30:26.359700+08:00",
+      "checkedAt": "2026-12-21T06:30:02.719747+08:00",
       "status": "ok"
     },
     {
       "id": "gemini-directory-feed",
       "family": "gemini",
       "url": "https://blog.google/technology/ai/rss/",
-      "checkedAt": "2026-12-14T15:17:57.950328+08:00",
+      "checkedAt": "2026-12-21T11:12:30.886371+08:00",
       "status": "ok"
     },
     {
       "id": "qwen-directory-qwen",
       "family": "qwen",
       "url": "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US",
-      "checkedAt": "2026-12-14T16:30:26.359700+08:00",
+      "checkedAt": "2026-12-21T06:30:02.719747+08:00",
       "status": "ok"
     },
     {
       "id": "deepseek-directory-hf",
       "family": "deepseek",
       "url": "https://huggingface.co/api/models?author=deepseek-ai&sort=createdAt&direction=-1&limit=30",
-      "checkedAt": "2026-12-14T16:30:26.359700+08:00",
+      "checkedAt": "2026-12-21T06:30:02.719747+08:00",
       "status": "ok"
     },
     {
       "id": "kimi-directory-index",
       "family": "kimi",
       "url": "https://www.kimi.com/blog",
-      "checkedAt": "2026-12-14T22:45:22.509230+08:00",
+      "checkedAt": "2026-12-21T16:15:02.135137+08:00",
       "status": "error"
     },
     {
       "id": "glm-directory-hf",
       "family": "glm",
       "url": "https://huggingface.co/api/models?author=zai-org&sort=createdAt&direction=-1&limit=30",
-      "checkedAt": "2026-12-14T16:30:26.359700+08:00",
+      "checkedAt": "2026-12-21T06:30:02.719747+08:00",
       "status": "ok"
     },
     {
       "id": "minimax-directory-index",
       "family": "minimax",
       "url": "https://www.minimax.io/blog",
-      "checkedAt": "2026-12-14T16:30:26.359700+08:00",
+      "checkedAt": "2026-12-21T06:30:02.719747+08:00",
       "status": "ok"
     },
     {
       "id": "seed-directory-index",
       "family": "seed",
       "url": "https://seed.bytedance.com/en/blog",
-      "checkedAt": "2026-12-14T22:45:22.509230+08:00",
+      "checkedAt": "2026-12-21T16:15:02.135137+08:00",
       "status": "error"
     },
     {
       "id": "grok-directory-index",
       "family": "grok",
       "url": "https://x.ai/news",
-      "checkedAt": "2026-12-14T16:30:26.359700+08:00",
+      "checkedAt": "2026-12-21T06:30:02.719747+08:00",
       "status": "ok"
     },
     {
       "id": "hunyuan-directory-hf",
       "family": "hunyuan",
       "url": "https://huggingface.co/api/models?author=tencent&sort=createdAt&direction=-1&limit=30",
-      "checkedAt": "2026-12-14T16:30:26.359700+08:00",
-      "status": "ok"
+      "checkedAt": "2026-12-21T16:15:02.135137+08:00",
+      "status": "error"
     },
     {
       "id": "ernie-directory-hf",
       "family": "ernie",
       "url": "https://huggingface.co/api/models?author=baidu&sort=createdAt&direction=-1&limit=30",
-      "checkedAt": "2026-12-14T16:30:26.359700+08:00",
+      "checkedAt": "2026-12-21T07:15:01.972526+08:00",
       "status": "ok"
     },
     {
       "id": "mistral-directory-index",
       "family": "mistral",
       "url": "https://mistral.ai/news",
-      "checkedAt": "2026-12-14T22:45:22.509230+08:00",
+      "checkedAt": "2026-12-21T16:15:02.135137+08:00",
       "status": "error"
     },
     {
       "id": "llama-directory-index",
       "family": "llama",
       "url": "https://about.fb.com/?s=Muse",
-      "checkedAt": "2026-12-14T22:45:22.509230+08:00",
+      "checkedAt": "2026-12-21T16:15:02.135137+08:00",
       "status": "error"
     },
     {
       "id": "seed-directory-hf",
       "family": "seed",
       "url": "https://huggingface.co/api/models?author=ByteDance-Seed&sort=createdAt&direction=-1&limit=30",
-      "checkedAt": "2026-12-14T16:30:26.359700+08:00",
+      "checkedAt": "2026-12-21T08:00:01.950071+08:00",
       "status": "ok"
     },
     {
       "id": "mistral-directory-hf",
       "family": "mistral",
       "url": "https://huggingface.co/api/models?author=mistralai&sort=createdAt&direction=-1&limit=30",
-      "checkedAt": "2026-12-14T16:30:26.359700+08:00",
+      "checkedAt": "2026-12-21T06:30:02.719747+08:00",
       "status": "ok"
     },
     {
       "id": "llama-directory-hf",
       "family": "llama",
       "url": "https://huggingface.co/api/models?author=meta-llama&sort=createdAt&direction=-1&limit=30",
-      "checkedAt": "2026-12-14T16:30:26.359700+08:00",
+      "checkedAt": "2026-12-21T06:30:02.719747+08:00",
       "status": "ok"
     },
     {
       "id": "reflection-directory-index",
       "family": "reflection",
       "url": "https://reflection.ai/blog",
-      "checkedAt": "2026-12-14T14:00:23.118480+08:00",
+      "checkedAt": "2026-12-21T16:11:10.992047+08:00",
       "status": "ok"
     },
     {
       "id": "reflection-directory-hf",
       "family": "reflection",
       "url": "https://huggingface.co/api/models?author=reflection&sort=createdAt&direction=-1&limit=30",
-      "checkedAt": "2026-12-14T17:00:25.288264+08:00",
+      "checkedAt": "2026-12-21T07:15:01.972526+08:00",
       "status": "ok"
     },
     {
       "id": "glm-source-f1db7ce988",
       "family": "glm",
       "url": "https://z.ai/blog/glm-5.4",
-      "checkedAt": "2026-12-14T17:00:25.288264+08:00",
+      "checkedAt": "2026-12-21T07:15:01.972526+08:00",
       "status": "ok"
     },
     {
       "id": "llama-source-033e5603f4",
       "family": "llama",
       "url": "https://about.fb.com/news/2026/10/introducing-muse-wonder-models/",
-      "checkedAt": "2026-12-14T17:00:25.288264+08:00",
+      "checkedAt": "2026-12-21T07:15:01.972526+08:00",
       "status": "ok"
     },
     {
@@ -891,7 +1449,7 @@
       "id": "reflection-source-943ea335ab",
       "family": "reflection",
       "url": "https://reflection.ai/blog/pretraining-beam2",
-      "checkedAt": "2026-12-14T14:00:23.118480+08:00",
+      "checkedAt": "2026-12-21T16:11:10.992047+08:00",
       "status": "ok"
     },
     {
@@ -1157,14 +1715,14 @@
       "id": "discovered-b2c90614b5e4",
       "family": "gemini",
       "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "checkedAt": "2026-12-14T14:45:25.621594+08:00",
+      "checkedAt": "2026-12-15T04:00:23.278192+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-da98d010a0f8",
       "family": "gemini",
       "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-      "checkedAt": "2026-12-14T14:45:25.621594+08:00",
+      "checkedAt": "2026-12-15T03:00:21.248183+08:00",
       "status": "ok"
     },
     {
@@ -1178,37 +1736,338 @@
       "id": "discovered-262bf506e3e1",
       "family": "openai",
       "url": "https://openai.com/policies/au-privacy-information",
-      "checkedAt": "2026-12-14T16:30:26.359700+08:00",
+      "checkedAt": "2026-12-15T04:45:21.739336+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-4009cd96dd72",
       "family": "openai",
       "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "checkedAt": "2026-12-14T16:30:26.359700+08:00",
+      "checkedAt": "2026-12-15T04:45:21.739336+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-88ab0d834e14",
       "family": "claude",
       "url": "https://www.anthropic.com/news/risk-report-updates",
-      "checkedAt": "2026-12-14T16:30:26.359700+08:00",
+      "checkedAt": "2026-12-15T17:00:02.610421+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-e81222d19300",
       "family": "openai",
       "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "checkedAt": "2026-12-14T16:30:26.359700+08:00",
+      "checkedAt": "2026-12-15T17:00:02.610421+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-c530ccf18939",
       "family": "openai",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "checkedAt": "2026-12-14T16:30:26.359700+08:00",
+      "checkedAt": "2026-12-15T17:00:02.610421+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-c06a90ebff09",
+      "family": "reflection",
+      "url": "https://reflection.ai/blog/scaling-beam-RL-infra-ray",
+      "checkedAt": "2026-12-16T03:00:02.690649+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-974ad9b2839a",
+      "family": "openai",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "checkedAt": "2026-12-16T05:30:01.982158+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-db0dc8bb8f48",
+      "family": "openai",
+      "url": "https://openai.com/index/meet-skydive",
+      "checkedAt": "2026-12-16T17:30:02.070476+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-5410625b4f9d",
+      "family": "openai",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "checkedAt": "2026-12-16T17:30:02.070476+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-fa9a3c982ae1",
+      "family": "deepseek",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/raw/main/README.md",
+      "checkedAt": "2026-12-16T17:30:02.070476+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-062ab09e0119",
+      "family": "openai",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "checkedAt": "2026-12-17T05:30:02.499733+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-07658956d3a4",
+      "family": "openai",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "checkedAt": "2026-12-17T05:30:02.499733+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-be7dd943d581",
+      "family": "openai",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "checkedAt": "2026-12-17T05:30:02.499733+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-cf43bdf13289",
+      "family": "openai",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "checkedAt": "2026-12-17T05:30:02.499733+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-4e15380ee7ce",
+      "family": "openai",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "checkedAt": "2026-12-18T05:45:02.482615+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-e86aae62215a",
+      "family": "openai",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "checkedAt": "2026-12-18T05:45:02.482615+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-297804c941d4",
+      "family": "openai",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "checkedAt": "2026-12-18T05:45:02.482615+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-4e8d7ac29fe6",
+      "family": "openai",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "checkedAt": "2026-12-18T05:45:02.482615+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-8613b98d30c2",
+      "family": "claude",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "checkedAt": "2026-12-18T05:45:02.482615+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-472a13cd5b8a",
+      "family": "gemini",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "checkedAt": "2026-12-17T23:30:02.135576+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-d479c9a88cf5",
+      "family": "gemini",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "checkedAt": "2026-12-17T23:15:02.070676+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-3681d10be001",
+      "family": "gemini",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "checkedAt": "2026-12-18T10:15:02.382857+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-c5aed2515ead",
+      "family": "gemini",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "checkedAt": "2026-12-18T12:30:02.519030+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-18c4d44b746c",
+      "family": "claude",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "checkedAt": "2026-12-18T06:15:02.502498+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-d5e7aa04c64b",
+      "family": "minimax",
+      "url": "https://www.minimax.io/blog/m4-rl-mopd",
+      "checkedAt": "2026-12-18T18:30:02.355694+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-b9e09e746230",
+      "family": "openai",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "checkedAt": "2026-12-18T18:00:02.434099+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-620dd4cd8a62",
+      "family": "openai",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "checkedAt": "2026-12-18T18:00:02.434099+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-cf141fdc12f8",
+      "family": "claude",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "checkedAt": "2026-12-19T06:15:02.175779+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-ebba7d7b1d91",
+      "family": "gemini",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "checkedAt": "2026-12-18T22:30:02.429783+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-a9e79e8ade0e",
+      "family": "openai",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "checkedAt": "2026-12-19T06:15:02.175779+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-87588e29dd02",
+      "family": "openai",
+      "url": "https://openai.com/index/global-post-election-report",
+      "checkedAt": "2026-12-19T06:15:02.175779+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-dc0c2d4f5a69",
+      "family": "mistral",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/raw/main/README.md",
+      "checkedAt": "2026-12-19T06:15:02.175779+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-3b172c26ebf4",
+      "family": "mistral",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/raw/main/README.md",
+      "checkedAt": "2026-12-19T18:15:02.291404+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-c55ac896ce09",
+      "family": "gemini",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "checkedAt": "2026-12-19T11:30:02.310237+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-e5453592470c",
+      "family": "gemini",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "checkedAt": "2026-12-19T09:15:02.731061+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-5780ebee5f59",
+      "family": "gemini",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "checkedAt": "2026-12-19T10:30:01.990726+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-ed1911e91199",
+      "family": "hunyuan",
+      "url": "https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8/raw/main/README.md",
+      "checkedAt": "2026-12-20T03:00:02.133199+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-8b276be8d444",
+      "family": "reflection",
+      "url": "https://reflection.ai/blog/customize-beam-codebase",
+      "checkedAt": "2026-12-21T04:30:02.258283+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-c5f89f08bb1a",
+      "family": "reflection",
+      "url": "https://reflection.ai/blog/customizing-a-501b-model-on-one-training-node",
+      "checkedAt": "2026-12-21T04:30:02.258283+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-88f5bfc0a828",
+      "family": "openai",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "checkedAt": "2026-12-21T07:15:01.972526+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-88243b2551bd",
+      "family": "openai",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "checkedAt": "2026-12-21T07:15:01.972526+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-59a3bc9939b0",
+      "family": "openai",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "checkedAt": "2026-12-21T07:15:01.972526+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-d83a856607b5",
+      "family": "openai",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "checkedAt": "2026-12-21T07:15:01.972526+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-5deaeedc4f14",
+      "family": "gemini",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "checkedAt": "2026-12-21T12:45:02.780721+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-5bd559d36208",
+      "family": "openai",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "checkedAt": "2026-12-21T07:15:01.972526+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-cafa28babd98",
+      "family": "openai",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "checkedAt": "2026-12-21T07:15:01.972526+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-30bc467cf00a",
+      "family": "openai",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "checkedAt": "2026-12-21T07:15:01.972526+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-d6aa18c5f02f",
+      "family": "claude",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "checkedAt": "2026-12-21T07:15:01.972526+08:00",
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-14T23:00:21.473445+08:00"
+  "checkedAt": "2026-12-21T16:15:02.135137+08:00"
 }
