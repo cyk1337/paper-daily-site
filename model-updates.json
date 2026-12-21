@@ -1179,6 +1179,69 @@
       "detectedAt": "2026-12-22T04:45:02.522267+08:00",
       "kind": "changed",
       "status": "reading-queued"
+    },
+    {
+      "id": "acd633c6ce9aa1d3ae5d",
+      "family": "openai",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "detectedAt": "2026-12-22T07:00:02.739087+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "1a655a4ec1e09318c52a",
+      "family": "openai",
+      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "detectedAt": "2026-12-22T07:00:02.739087+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "a23a00d69cf03fa86ccf",
+      "family": "openai",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "detectedAt": "2026-12-22T07:00:02.739087+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "40c785830ac9b4f6de1b",
+      "family": "openai",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "detectedAt": "2026-12-22T07:00:02.739087+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "658dc8f75b556c9f7a36",
+      "family": "openai",
+      "title": "Firmware Vulnerability Research With Codex",
+      "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+      "detectedAt": "2026-12-22T07:00:02.739087+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "68228ae357423452371c",
+      "family": "claude",
+      "title": "Sharing our current approach to aligning Claude",
+      "url": "https://www.anthropic.com/research/aligning-claude",
+      "detectedAt": "2026-12-22T07:00:02.739087+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "9e55db5bb5c9fd2f5847",
+      "family": "claude",
+      "title": "Updating Claude’s constitution",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "detectedAt": "2026-12-22T07:00:02.739087+08:00",
+      "kind": "new",
+      "status": "reading-queued"
     }
   ],
   "checks": [
@@ -1186,28 +1249,28 @@
       "id": "qwen-source-756563a414",
       "family": "qwen",
       "url": "https://qwen.ai/blog?id=qwen4-max",
-      "checkedAt": "2026-12-21T18:45:02.332204+08:00",
+      "checkedAt": "2026-12-22T07:00:02.739087+08:00",
       "status": "ok"
     },
     {
       "id": "deepseek-source-802b1a68e3",
       "family": "deepseek",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/resolve/main/DeepSeek_V41_Tech_Report.pdf",
-      "checkedAt": "2026-12-21T18:45:02.332204+08:00",
+      "checkedAt": "2026-12-22T07:00:02.739087+08:00",
       "status": "ok"
     },
     {
       "id": "deepseek-source-8eb12065b9",
       "family": "deepseek",
       "url": "https://api-docs.deepseek.com/quick_start/pricing",
-      "checkedAt": "2026-12-21T18:45:02.332204+08:00",
+      "checkedAt": "2026-12-22T07:00:02.739087+08:00",
       "status": "ok"
     },
     {
       "id": "kimi-source-888768b21d",
       "family": "kimi",
       "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro/raw/main/README.md",
-      "checkedAt": "2026-12-21T18:45:02.332204+08:00",
+      "checkedAt": "2026-12-22T07:00:02.739087+08:00",
       "status": "ok"
     },
     {
@@ -1228,35 +1291,35 @@
       "id": "minimax-source-f788f048a7",
       "family": "minimax",
       "url": "https://raw.githubusercontent.com/MiniMax-AI/MiniMax-M4/main/docs/MiniMax_M4_Technical_Report.pdf",
-      "checkedAt": "2026-12-21T18:45:02.332204+08:00",
+      "checkedAt": "2026-12-22T07:00:02.739087+08:00",
       "status": "ok"
     },
     {
       "id": "minimax-source-80cba603e0",
       "family": "minimax",
       "url": "https://www.minimax.io/blog/m4",
-      "checkedAt": "2026-12-21T18:45:02.332204+08:00",
+      "checkedAt": "2026-12-22T07:00:02.739087+08:00",
       "status": "ok"
     },
     {
       "id": "seed-source-3dca707bb3",
       "family": "seed",
       "url": "https://seed.bytedance.com/en/blog/seed2-1-officially-released-advancing-ai-productivity",
-      "checkedAt": "2026-12-21T18:45:02.332204+08:00",
+      "checkedAt": "2026-12-22T07:00:02.739087+08:00",
       "status": "ok"
     },
     {
       "id": "openai-source-8f6af8c44a",
       "family": "openai",
       "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-      "checkedAt": "2026-12-21T18:45:02.332204+08:00",
+      "checkedAt": "2026-12-22T07:00:02.739087+08:00",
       "status": "ok"
     },
     {
       "id": "claude-source-a989f15820",
       "family": "claude",
       "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-      "checkedAt": "2026-12-21T18:45:02.332204+08:00",
+      "checkedAt": "2026-12-22T07:00:02.739087+08:00",
       "status": "ok"
     },
     {
@@ -1277,14 +1340,14 @@
       "id": "grok-source-39b901174b",
       "family": "grok",
       "url": "https://x.ai/news/grok-4-7",
-      "checkedAt": "2026-12-21T18:45:02.332204+08:00",
+      "checkedAt": "2026-12-22T07:00:02.739087+08:00",
       "status": "ok"
     },
     {
       "id": "grok-source-2b950d5a74",
       "family": "grok",
       "url": "https://docs.x.ai/developers/release-notes",
-      "checkedAt": "2026-12-21T18:45:02.332204+08:00",
+      "checkedAt": "2026-12-22T07:00:02.739087+08:00",
       "status": "ok"
     },
     {
@@ -1298,14 +1361,14 @@
       "id": "ernie-source-8c9643fa13",
       "family": "ernie",
       "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview/raw/main/README.md",
-      "checkedAt": "2026-12-21T18:45:02.332204+08:00",
+      "checkedAt": "2026-12-22T07:00:02.739087+08:00",
       "status": "ok"
     },
     {
       "id": "mistral-source-593d922e13",
       "family": "mistral",
       "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/raw/main/README.md",
-      "checkedAt": "2026-12-21T18:45:02.332204+08:00",
+      "checkedAt": "2026-12-22T07:00:02.739087+08:00",
       "status": "ok"
     },
     {
@@ -1326,14 +1389,14 @@
       "id": "openai-directory-feed",
       "family": "openai",
       "url": "https://openai.com/news/rss.xml",
-      "checkedAt": "2026-12-21T18:45:02.332204+08:00",
+      "checkedAt": "2026-12-22T07:00:02.739087+08:00",
       "status": "ok"
     },
     {
       "id": "claude-directory-index",
       "family": "claude",
       "url": "https://www.anthropic.com/news",
-      "checkedAt": "2026-12-21T18:45:02.332204+08:00",
+      "checkedAt": "2026-12-22T07:00:02.739087+08:00",
       "status": "ok"
     },
     {
@@ -1347,14 +1410,14 @@
       "id": "qwen-directory-qwen",
       "family": "qwen",
       "url": "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US",
-      "checkedAt": "2026-12-21T18:45:02.332204+08:00",
+      "checkedAt": "2026-12-22T07:00:02.739087+08:00",
       "status": "ok"
     },
     {
       "id": "deepseek-directory-hf",
       "family": "deepseek",
       "url": "https://huggingface.co/api/models?author=deepseek-ai&sort=createdAt&direction=-1&limit=30",
-      "checkedAt": "2026-12-21T18:45:02.332204+08:00",
+      "checkedAt": "2026-12-22T07:00:02.739087+08:00",
       "status": "ok"
     },
     {
@@ -1368,14 +1431,14 @@
       "id": "glm-directory-hf",
       "family": "glm",
       "url": "https://huggingface.co/api/models?author=zai-org&sort=createdAt&direction=-1&limit=30",
-      "checkedAt": "2026-12-21T18:45:02.332204+08:00",
+      "checkedAt": "2026-12-22T07:00:02.739087+08:00",
       "status": "ok"
     },
     {
       "id": "minimax-directory-index",
       "family": "minimax",
       "url": "https://www.minimax.io/blog",
-      "checkedAt": "2026-12-21T18:45:02.332204+08:00",
+      "checkedAt": "2026-12-22T07:00:02.739087+08:00",
       "status": "ok"
     },
     {
@@ -1389,7 +1452,7 @@
       "id": "grok-directory-index",
       "family": "grok",
       "url": "https://x.ai/news",
-      "checkedAt": "2026-12-21T18:45:02.332204+08:00",
+      "checkedAt": "2026-12-22T07:00:02.739087+08:00",
       "status": "ok"
     },
     {
@@ -1431,14 +1494,14 @@
       "id": "mistral-directory-hf",
       "family": "mistral",
       "url": "https://huggingface.co/api/models?author=mistralai&sort=createdAt&direction=-1&limit=30",
-      "checkedAt": "2026-12-21T18:45:02.332204+08:00",
+      "checkedAt": "2026-12-22T07:00:02.739087+08:00",
       "status": "ok"
     },
     {
       "id": "llama-directory-hf",
       "family": "llama",
       "url": "https://huggingface.co/api/models?author=meta-llama&sort=createdAt&direction=-1&limit=30",
-      "checkedAt": "2026-12-21T18:45:02.332204+08:00",
+      "checkedAt": "2026-12-22T07:00:02.739087+08:00",
       "status": "ok"
     },
     {
@@ -2128,5 +2191,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-22T06:45:01.942140+08:00"
+  "checkedAt": "2026-12-22T07:00:02.739087+08:00"
 }
