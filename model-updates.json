@@ -1225,8 +1225,8 @@
       "id": "gemini-source-be0aed2f51",
       "family": "gemini",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
-      "checkedAt": "2026-12-21T15:30:02.547525+08:00",
-      "status": "error"
+      "checkedAt": "2026-12-21T16:45:02.282428+08:00",
+      "status": "ok"
     },
     {
       "id": "grok-source-39b901174b",
@@ -1995,14 +1995,14 @@
       "id": "discovered-8b276be8d444",
       "family": "reflection",
       "url": "https://reflection.ai/blog/customize-beam-codebase",
-      "checkedAt": "2026-12-21T04:30:02.258283+08:00",
+      "checkedAt": "2026-12-21T16:45:02.282428+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-c5f89f08bb1a",
       "family": "reflection",
       "url": "https://reflection.ai/blog/customizing-a-501b-model-on-one-training-node",
-      "checkedAt": "2026-12-21T04:30:02.258283+08:00",
+      "checkedAt": "2026-12-21T16:45:02.282428+08:00",
       "status": "ok"
     },
     {
@@ -2069,5 +2069,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-21T16:15:02.135137+08:00"
+  "checkedAt": "2026-12-21T16:45:02.282428+08:00"
 }
