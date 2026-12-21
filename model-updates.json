@@ -1358,7 +1358,7 @@
       "id": "ernie-directory-hf",
       "family": "ernie",
       "url": "https://huggingface.co/api/models?author=baidu&sort=createdAt&direction=-1&limit=30",
-      "checkedAt": "2026-12-21T07:15:01.972526+08:00",
+      "checkedAt": "2026-12-21T19:15:02.131820+08:00",
       "status": "ok"
     },
     {
@@ -1407,21 +1407,21 @@
       "id": "reflection-directory-hf",
       "family": "reflection",
       "url": "https://huggingface.co/api/models?author=reflection&sort=createdAt&direction=-1&limit=30",
-      "checkedAt": "2026-12-21T07:15:01.972526+08:00",
+      "checkedAt": "2026-12-21T19:15:02.131820+08:00",
       "status": "ok"
     },
     {
       "id": "glm-source-f1db7ce988",
       "family": "glm",
       "url": "https://z.ai/blog/glm-5.4",
-      "checkedAt": "2026-12-21T07:15:01.972526+08:00",
+      "checkedAt": "2026-12-21T19:15:02.131820+08:00",
       "status": "ok"
     },
     {
       "id": "llama-source-033e5603f4",
       "family": "llama",
       "url": "https://about.fb.com/news/2026/10/introducing-muse-wonder-models/",
-      "checkedAt": "2026-12-21T07:15:01.972526+08:00",
+      "checkedAt": "2026-12-21T19:15:02.131820+08:00",
       "status": "ok"
     },
     {
@@ -2009,28 +2009,28 @@
       "id": "discovered-88f5bfc0a828",
       "family": "openai",
       "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "checkedAt": "2026-12-21T07:15:01.972526+08:00",
+      "checkedAt": "2026-12-21T19:15:02.131820+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-88243b2551bd",
       "family": "openai",
       "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "checkedAt": "2026-12-21T07:15:01.972526+08:00",
+      "checkedAt": "2026-12-21T19:15:02.131820+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-59a3bc9939b0",
       "family": "openai",
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "checkedAt": "2026-12-21T07:15:01.972526+08:00",
+      "checkedAt": "2026-12-21T19:15:02.131820+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-d83a856607b5",
       "family": "openai",
       "url": "https://openai.com/index/market-beyond-your-means",
-      "checkedAt": "2026-12-21T07:15:01.972526+08:00",
+      "checkedAt": "2026-12-21T19:15:02.131820+08:00",
       "status": "ok"
     },
     {
@@ -2044,30 +2044,30 @@
       "id": "discovered-5bd559d36208",
       "family": "openai",
       "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "checkedAt": "2026-12-21T07:15:01.972526+08:00",
+      "checkedAt": "2026-12-21T19:15:02.131820+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-cafa28babd98",
       "family": "openai",
       "url": "https://openai.com/business/customer-stories/qodo",
-      "checkedAt": "2026-12-21T07:15:01.972526+08:00",
+      "checkedAt": "2026-12-21T19:15:02.131820+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-30bc467cf00a",
       "family": "openai",
       "url": "https://openai.com/index/faster-inference-with-etched",
-      "checkedAt": "2026-12-21T07:15:01.972526+08:00",
+      "checkedAt": "2026-12-21T19:15:02.131820+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-d6aa18c5f02f",
       "family": "claude",
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "checkedAt": "2026-12-21T07:15:01.972526+08:00",
+      "checkedAt": "2026-12-21T19:15:02.131820+08:00",
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-21T18:45:02.332204+08:00"
+  "checkedAt": "2026-12-21T19:15:02.131820+08:00"
 }
