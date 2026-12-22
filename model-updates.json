@@ -1389,7 +1389,7 @@
       "id": "gemini-source-6825ae5281",
       "family": "gemini",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
-      "checkedAt": "2026-12-22T16:00:02.103299+08:00",
+      "checkedAt": "2026-12-23T04:15:02.685478+08:00",
       "status": "ok"
     },
     {
@@ -1620,7 +1620,7 @@
       "id": "reflection-source-943ea335ab",
       "family": "reflection",
       "url": "https://reflection.ai/blog/pretraining-beam2",
-      "checkedAt": "2026-12-22T16:15:02.619244+08:00",
+      "checkedAt": "2026-12-23T04:15:02.685478+08:00",
       "status": "ok"
     },
     {
@@ -2331,5 +2331,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-23T03:30:02.506031+08:00"
+  "checkedAt": "2026-12-23T04:15:02.685478+08:00"
 }
