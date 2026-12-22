@@ -1417,7 +1417,7 @@
       "id": "hunyuan-source-18dbb86eee",
       "family": "hunyuan",
       "url": "https://huggingface.co/tencent/Hy4/raw/main/README.md",
-      "checkedAt": "2026-12-22T08:15:02.629604+08:00",
+      "checkedAt": "2026-12-22T20:15:18.773558+08:00",
       "status": "ok"
     },
     {
@@ -2331,5 +2331,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-22T19:30:02.664149+08:00"
+  "checkedAt": "2026-12-22T20:15:18.773558+08:00"
 }
