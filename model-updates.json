@@ -1351,7 +1351,7 @@
       "id": "gemini-source-be0aed2f51",
       "family": "gemini",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
-      "checkedAt": "2026-12-22T04:45:02.522267+08:00",
+      "checkedAt": "2026-12-22T16:47:27.923033+08:00",
       "status": "ok"
     },
     {
@@ -1400,7 +1400,7 @@
       "id": "aa",
       "family": "aa",
       "url": "https://artificialanalysis.ai/leaderboards/models",
-      "checkedAt": "2026-12-22T15:00:02.603263+08:00",
+      "checkedAt": "2026-12-22T16:15:02.619244+08:00",
       "status": "error"
     },
     {
@@ -1442,7 +1442,7 @@
       "id": "kimi-directory-index",
       "family": "kimi",
       "url": "https://www.kimi.com/blog",
-      "checkedAt": "2026-12-22T15:00:02.603263+08:00",
+      "checkedAt": "2026-12-22T16:15:02.619244+08:00",
       "status": "error"
     },
     {
@@ -1463,7 +1463,7 @@
       "id": "seed-directory-index",
       "family": "seed",
       "url": "https://seed.bytedance.com/en/blog",
-      "checkedAt": "2026-12-22T15:00:02.603263+08:00",
+      "checkedAt": "2026-12-22T16:15:02.619244+08:00",
       "status": "error"
     },
     {
@@ -1477,7 +1477,7 @@
       "id": "hunyuan-directory-hf",
       "family": "hunyuan",
       "url": "https://huggingface.co/api/models?author=tencent&sort=createdAt&direction=-1&limit=30",
-      "checkedAt": "2026-12-22T15:00:02.603263+08:00",
+      "checkedAt": "2026-12-22T16:15:02.619244+08:00",
       "status": "ok"
     },
     {
@@ -1491,14 +1491,14 @@
       "id": "mistral-directory-index",
       "family": "mistral",
       "url": "https://mistral.ai/news",
-      "checkedAt": "2026-12-22T15:00:02.603263+08:00",
+      "checkedAt": "2026-12-22T16:15:02.619244+08:00",
       "status": "error"
     },
     {
       "id": "llama-directory-index",
       "family": "llama",
       "url": "https://about.fb.com/?s=Muse",
-      "checkedAt": "2026-12-22T15:00:02.603263+08:00",
+      "checkedAt": "2026-12-22T16:15:02.619244+08:00",
       "status": "error"
     },
     {
@@ -1526,8 +1526,8 @@
       "id": "reflection-directory-index",
       "family": "reflection",
       "url": "https://reflection.ai/blog",
-      "checkedAt": "2026-12-22T04:15:02.254950+08:00",
-      "status": "ok"
+      "checkedAt": "2026-12-22T16:15:02.619244+08:00",
+      "status": "error"
     },
     {
       "id": "reflection-directory-hf",
@@ -1575,7 +1575,7 @@
       "id": "reflection-source-943ea335ab",
       "family": "reflection",
       "url": "https://reflection.ai/blog/pretraining-beam2",
-      "checkedAt": "2026-12-22T04:15:02.254950+08:00",
+      "checkedAt": "2026-12-22T16:15:02.619244+08:00",
       "status": "ok"
     },
     {
@@ -2198,14 +2198,14 @@
       "id": "discovered-d433c7cf24b9",
       "family": "reflection",
       "url": "https://reflection.ai/blog/beam2-base-access",
-      "checkedAt": "2026-12-22T04:30:02.048402+08:00",
+      "checkedAt": "2026-12-22T16:47:27.923033+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-c1ba2ca71368",
       "family": "reflection",
       "url": "https://reflection.ai/blog/laser-investigate",
-      "checkedAt": "2026-12-22T04:30:02.048402+08:00",
+      "checkedAt": "2026-12-22T16:47:27.923033+08:00",
       "status": "ok"
     },
     {
@@ -2265,5 +2265,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-22T16:00:02.103299+08:00"
+  "checkedAt": "2026-12-22T16:47:27.923033+08:00"
 }
