@@ -1396,8 +1396,8 @@
       "id": "gemini-source-be0aed2f51",
       "family": "gemini",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
-      "checkedAt": "2026-12-22T16:47:27.923033+08:00",
-      "status": "ok"
+      "checkedAt": "2026-12-23T05:00:02.012409+08:00",
+      "status": "error"
     },
     {
       "id": "grok-source-39b901174b",
@@ -2243,14 +2243,14 @@
       "id": "discovered-d433c7cf24b9",
       "family": "reflection",
       "url": "https://reflection.ai/blog/beam2-base-access",
-      "checkedAt": "2026-12-22T16:47:27.923033+08:00",
+      "checkedAt": "2026-12-23T05:00:02.012409+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-c1ba2ca71368",
       "family": "reflection",
       "url": "https://reflection.ai/blog/laser-investigate",
-      "checkedAt": "2026-12-22T16:47:27.923033+08:00",
+      "checkedAt": "2026-12-23T05:00:02.012409+08:00",
       "status": "ok"
     },
     {
@@ -2331,5 +2331,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-23T04:45:02.327436+08:00"
+  "checkedAt": "2026-12-23T05:00:02.012409+08:00"
 }
