@@ -1496,7 +1496,7 @@
       "id": "seed-directory-hf",
       "family": "seed",
       "url": "https://huggingface.co/api/models?author=ByteDance-Seed&sort=createdAt&direction=-1&limit=30",
-      "checkedAt": "2026-12-21T21:15:02.556387+08:00",
+      "checkedAt": "2026-12-22T09:30:02.346489+08:00",
       "status": "ok"
     },
     {
@@ -2249,5 +2249,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-22T09:00:02.199740+08:00"
+  "checkedAt": "2026-12-22T09:30:02.346489+08:00"
 }
