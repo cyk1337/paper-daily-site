@@ -1425,8 +1425,8 @@
       "id": "gemini-source-6825ae5281",
       "family": "gemini",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
-      "checkedAt": "2026-12-23T16:30:02.245644+08:00",
-      "status": "error"
+      "checkedAt": "2026-12-23T17:30:02.261840+08:00",
+      "status": "ok"
     },
     {
       "id": "gemini-source-be0aed2f51",
@@ -1607,7 +1607,7 @@
       "id": "reflection-directory-index",
       "family": "reflection",
       "url": "https://reflection.ai/blog",
-      "checkedAt": "2026-12-23T05:30:01.818822+08:00",
+      "checkedAt": "2026-12-23T17:30:02.261840+08:00",
       "status": "ok"
     },
     {
@@ -2388,5 +2388,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-23T16:45:02.367279+08:00"
+  "checkedAt": "2026-12-23T17:30:02.261840+08:00"
 }
