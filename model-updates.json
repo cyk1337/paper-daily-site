@@ -2349,44 +2349,44 @@
       "id": "discovered-8d12fe1fc953",
       "family": "openai",
       "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "checkedAt": "2026-12-23T07:45:02.075063+08:00",
+      "checkedAt": "2026-12-23T19:45:02.147758+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-dddb47cfb9be",
       "family": "claude",
       "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
-      "checkedAt": "2026-12-23T07:45:02.075063+08:00",
+      "checkedAt": "2026-12-23T19:45:02.147758+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-5a38cd0ea946",
       "family": "minimax",
       "url": "https://www.minimax.io/blog/eda-chip-design",
-      "checkedAt": "2026-12-23T07:45:02.075063+08:00",
+      "checkedAt": "2026-12-23T19:45:02.147758+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-485b3725f878",
       "family": "openai",
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "checkedAt": "2026-12-23T07:45:02.075063+08:00",
+      "checkedAt": "2026-12-23T19:45:02.147758+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-bcb138e27759",
       "family": "openai",
       "url": "https://openai.com/index/openai-safety-cases-update",
-      "checkedAt": "2026-12-23T07:45:02.075063+08:00",
+      "checkedAt": "2026-12-23T19:45:02.147758+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-f0d10c283149",
       "family": "openai",
       "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "checkedAt": "2026-12-23T07:45:02.075063+08:00",
+      "checkedAt": "2026-12-23T19:45:02.147758+08:00",
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-23T19:30:02.730151+08:00"
+  "checkedAt": "2026-12-23T19:45:02.147758+08:00"
 }
