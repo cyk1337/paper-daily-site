@@ -1773,7 +1773,7 @@
       "id": "reflection-source-943ea335ab",
       "family": "reflection",
       "url": "https://reflection.ai/blog/pretraining-beam2",
-      "checkedAt": "2026-12-24T04:30:02.734203+08:00",
+      "checkedAt": "2026-12-24T16:30:02.793383+08:00",
       "status": "ok"
     },
     {
@@ -2540,5 +2540,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-24T15:30:02.849971+08:00"
+  "checkedAt": "2026-12-24T16:30:02.793383+08:00"
 }
