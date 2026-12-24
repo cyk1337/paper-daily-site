@@ -1440,6 +1440,24 @@
       "detectedAt": "2026-12-24T07:45:02.352570+08:00",
       "kind": "changed",
       "status": "reading-queued"
+    },
+    {
+      "id": "78988862634292aebffa",
+      "family": "hunyuan",
+      "title": "raw",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash-INT4/raw/main/README.md",
+      "detectedAt": "2026-12-24T13:00:02.835128+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "1d4edb6ca2fd1c664bce",
+      "family": "hunyuan",
+      "title": "raw",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash/raw/main/README.md",
+      "detectedAt": "2026-12-24T13:00:02.835128+08:00",
+      "kind": "new",
+      "status": "reading-queued"
     }
   ],
   "checks": [
@@ -1580,7 +1598,7 @@
       "id": "aa",
       "family": "aa",
       "url": "https://artificialanalysis.ai/leaderboards/models",
-      "checkedAt": "2026-12-24T12:00:02.579689+08:00",
+      "checkedAt": "2026-12-24T13:00:02.835128+08:00",
       "status": "error"
     },
     {
@@ -1601,7 +1619,7 @@
       "id": "gemini-directory-feed",
       "family": "gemini",
       "url": "https://blog.google/technology/ai/rss/",
-      "checkedAt": "2026-12-24T01:00:02.275597+08:00",
+      "checkedAt": "2026-12-24T13:00:02.835128+08:00",
       "status": "ok"
     },
     {
@@ -1622,7 +1640,7 @@
       "id": "kimi-directory-index",
       "family": "kimi",
       "url": "https://www.kimi.com/blog",
-      "checkedAt": "2026-12-24T12:00:02.579689+08:00",
+      "checkedAt": "2026-12-24T13:00:02.835128+08:00",
       "status": "error"
     },
     {
@@ -1643,7 +1661,7 @@
       "id": "seed-directory-index",
       "family": "seed",
       "url": "https://seed.bytedance.com/en/blog",
-      "checkedAt": "2026-12-24T12:00:02.579689+08:00",
+      "checkedAt": "2026-12-24T13:00:02.835128+08:00",
       "status": "error"
     },
     {
@@ -1657,7 +1675,7 @@
       "id": "hunyuan-directory-hf",
       "family": "hunyuan",
       "url": "https://huggingface.co/api/models?author=tencent&sort=createdAt&direction=-1&limit=30",
-      "checkedAt": "2026-12-24T12:00:02.579689+08:00",
+      "checkedAt": "2026-12-24T13:00:02.835128+08:00",
       "status": "ok"
     },
     {
@@ -1671,14 +1689,14 @@
       "id": "mistral-directory-index",
       "family": "mistral",
       "url": "https://mistral.ai/news",
-      "checkedAt": "2026-12-24T12:00:02.579689+08:00",
+      "checkedAt": "2026-12-24T13:00:02.835128+08:00",
       "status": "error"
     },
     {
       "id": "llama-directory-index",
       "family": "llama",
       "url": "https://about.fb.com/?s=Muse",
-      "checkedAt": "2026-12-24T12:00:02.579689+08:00",
+      "checkedAt": "2026-12-24T13:00:02.835128+08:00",
       "status": "error"
     },
     {
@@ -2506,7 +2524,21 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4/raw/main/README.md",
       "checkedAt": "2026-12-24T08:00:02.585390+08:00",
       "status": "ok"
+    },
+    {
+      "id": "discovered-259116266d55",
+      "family": "hunyuan",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash-INT4/raw/main/README.md",
+      "checkedAt": "2026-12-24T13:15:02.465616+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-9aeeacc35ce4",
+      "family": "hunyuan",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash/raw/main/README.md",
+      "checkedAt": "2026-12-24T13:15:02.465616+08:00",
+      "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-24T12:00:02.579689+08:00"
+  "checkedAt": "2026-12-24T13:15:02.465616+08:00"
 }
