@@ -1476,6 +1476,24 @@
       "detectedAt": "2026-12-24T19:45:02.402640+08:00",
       "kind": "new",
       "status": "reading-queued"
+    },
+    {
+      "id": "a3a93ab9b94bbc47efc1",
+      "family": "hunyuan",
+      "title": "raw",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash-INT4/raw/main/README.md",
+      "detectedAt": "2026-12-25T01:15:02.770692+08:00",
+      "kind": "changed",
+      "status": "reading-queued"
+    },
+    {
+      "id": "4620839c4ba0323a59f9",
+      "family": "hunyuan",
+      "title": "raw",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash/raw/main/README.md",
+      "detectedAt": "2026-12-25T01:15:02.770692+08:00",
+      "kind": "changed",
+      "status": "reading-queued"
     }
   ],
   "checks": [
@@ -1637,8 +1655,8 @@
       "id": "gemini-directory-feed",
       "family": "gemini",
       "url": "https://blog.google/technology/ai/rss/",
-      "checkedAt": "2026-12-24T13:00:02.835128+08:00",
-      "status": "ok"
+      "checkedAt": "2026-12-25T01:15:02.770692+08:00",
+      "status": "error"
     },
     {
       "id": "qwen-directory-qwen",
@@ -2547,14 +2565,14 @@
       "id": "discovered-259116266d55",
       "family": "hunyuan",
       "url": "https://huggingface.co/tencent/Hy4.1-flash-INT4/raw/main/README.md",
-      "checkedAt": "2026-12-24T13:15:02.465616+08:00",
+      "checkedAt": "2026-12-25T01:15:02.770692+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-9aeeacc35ce4",
       "family": "hunyuan",
       "url": "https://huggingface.co/tencent/Hy4.1-flash/raw/main/README.md",
-      "checkedAt": "2026-12-24T13:15:02.465616+08:00",
+      "checkedAt": "2026-12-25T01:15:02.770692+08:00",
       "status": "ok"
     },
     {
@@ -2572,5 +2590,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-25T00:30:02.481057+08:00"
+  "checkedAt": "2026-12-25T01:15:02.770692+08:00"
 }
