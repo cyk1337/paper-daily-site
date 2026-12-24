@@ -1655,7 +1655,7 @@
       "id": "gemini-directory-feed",
       "family": "gemini",
       "url": "https://blog.google/technology/ai/rss/",
-      "checkedAt": "2026-12-25T01:15:02.770692+08:00",
+      "checkedAt": "2026-12-25T02:15:02.841362+08:00",
       "status": "error"
     },
     {
@@ -2590,5 +2590,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-25T01:30:02.692472+08:00"
+  "checkedAt": "2026-12-25T02:15:02.841362+08:00"
 }
