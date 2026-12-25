@@ -1578,8 +1578,8 @@
       "id": "gemini-source-6825ae5281",
       "family": "gemini",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
-      "checkedAt": "2026-12-25T07:00:02.019187+08:00",
-      "status": "error"
+      "checkedAt": "2026-12-25T08:15:02.748553+08:00",
+      "status": "ok"
     },
     {
       "id": "gemini-source-be0aed2f51",
@@ -2544,21 +2544,21 @@
       "id": "discovered-7c825765ca73",
       "family": "openai",
       "url": "https://openai.com/index/animating-worlds",
-      "checkedAt": "2026-12-24T20:15:02.094416+08:00",
+      "checkedAt": "2026-12-25T08:15:02.748553+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-ab5268381f74",
       "family": "glm",
       "url": "https://huggingface.co/zai-org/GLM-5.4-BF16/raw/main/README.md",
-      "checkedAt": "2026-12-24T20:15:02.094416+08:00",
+      "checkedAt": "2026-12-25T08:15:02.748553+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-f37387fc4366",
       "family": "glm",
       "url": "https://huggingface.co/zai-org/GLM-5.4/raw/main/README.md",
-      "checkedAt": "2026-12-24T20:15:02.094416+08:00",
+      "checkedAt": "2026-12-25T08:15:02.748553+08:00",
       "status": "ok"
     },
     {
@@ -2579,16 +2579,16 @@
       "id": "discovered-4fab33da7871",
       "family": "openai",
       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "checkedAt": "2026-12-24T20:00:02.079063+08:00",
+      "checkedAt": "2026-12-25T08:15:02.748553+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-2911a78339c5",
       "family": "glm",
       "url": "https://huggingface.co/zai-org/GLM-5.4-FP8/raw/main/README.md",
-      "checkedAt": "2026-12-24T20:00:02.079063+08:00",
+      "checkedAt": "2026-12-25T08:15:02.748553+08:00",
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-25T08:00:01.818811+08:00"
+  "checkedAt": "2026-12-25T08:15:02.748553+08:00"
 }
