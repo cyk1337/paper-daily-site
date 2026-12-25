@@ -1550,7 +1550,7 @@
       "id": "minimax-source-80cba603e0",
       "family": "minimax",
       "url": "https://www.minimax.io/blog/m4",
-      "checkedAt": "2026-12-24T20:45:02.786913+08:00",
+      "checkedAt": "2026-12-25T09:00:02.058577+08:00",
       "status": "ok"
     },
     {
@@ -1606,7 +1606,7 @@
       "id": "hunyuan-source-18dbb86eee",
       "family": "hunyuan",
       "url": "https://huggingface.co/tencent/Hy4/raw/main/README.md",
-      "checkedAt": "2026-12-24T20:45:02.786913+08:00",
+      "checkedAt": "2026-12-25T09:00:02.058577+08:00",
       "status": "ok"
     },
     {
@@ -1634,7 +1634,7 @@
       "id": "aa",
       "family": "aa",
       "url": "https://artificialanalysis.ai/leaderboards/models",
-      "checkedAt": "2026-12-25T07:45:01.968564+08:00",
+      "checkedAt": "2026-12-25T08:45:02.356144+08:00",
       "status": "error"
     },
     {
@@ -1676,7 +1676,7 @@
       "id": "kimi-directory-index",
       "family": "kimi",
       "url": "https://www.kimi.com/blog",
-      "checkedAt": "2026-12-25T07:45:01.968564+08:00",
+      "checkedAt": "2026-12-25T08:45:02.356144+08:00",
       "status": "error"
     },
     {
@@ -1690,14 +1690,14 @@
       "id": "minimax-directory-index",
       "family": "minimax",
       "url": "https://www.minimax.io/blog",
-      "checkedAt": "2026-12-24T20:45:02.786913+08:00",
+      "checkedAt": "2026-12-25T09:00:02.058577+08:00",
       "status": "ok"
     },
     {
       "id": "seed-directory-index",
       "family": "seed",
       "url": "https://seed.bytedance.com/en/blog",
-      "checkedAt": "2026-12-25T07:45:01.968564+08:00",
+      "checkedAt": "2026-12-25T08:45:02.356144+08:00",
       "status": "error"
     },
     {
@@ -1711,7 +1711,7 @@
       "id": "hunyuan-directory-hf",
       "family": "hunyuan",
       "url": "https://huggingface.co/api/models?author=tencent&sort=createdAt&direction=-1&limit=30",
-      "checkedAt": "2026-12-25T07:45:01.968564+08:00",
+      "checkedAt": "2026-12-25T08:45:02.356144+08:00",
       "status": "ok"
     },
     {
@@ -1725,14 +1725,14 @@
       "id": "mistral-directory-index",
       "family": "mistral",
       "url": "https://mistral.ai/news",
-      "checkedAt": "2026-12-25T07:45:01.968564+08:00",
+      "checkedAt": "2026-12-25T08:45:02.356144+08:00",
       "status": "error"
     },
     {
       "id": "llama-directory-index",
       "family": "llama",
       "url": "https://about.fb.com/?s=Muse",
-      "checkedAt": "2026-12-25T07:45:01.968564+08:00",
+      "checkedAt": "2026-12-25T08:45:02.356144+08:00",
       "status": "error"
     },
     {
@@ -2590,5 +2590,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-25T08:15:02.748553+08:00"
+  "checkedAt": "2026-12-25T09:00:02.058577+08:00"
 }
