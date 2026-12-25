@@ -1494,6 +1494,15 @@
       "detectedAt": "2026-12-25T01:15:02.770692+08:00",
       "kind": "changed",
       "status": "reading-queued"
+    },
+    {
+      "id": "59fe49e28414a30ab80a",
+      "family": "hunyuan",
+      "title": "raw",
+      "url": "https://huggingface.co/tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8/raw/main/README.md",
+      "detectedAt": "2026-12-25T23:45:02.821294+08:00",
+      "kind": "new",
+      "status": "reading-queued"
     }
   ],
   "checks": [
@@ -1634,7 +1643,7 @@
       "id": "aa",
       "family": "aa",
       "url": "https://artificialanalysis.ai/leaderboards/models",
-      "checkedAt": "2026-12-25T22:45:02.438908+08:00",
+      "checkedAt": "2026-12-25T23:45:02.821294+08:00",
       "status": "error"
     },
     {
@@ -1676,7 +1685,7 @@
       "id": "kimi-directory-index",
       "family": "kimi",
       "url": "https://www.kimi.com/blog",
-      "checkedAt": "2026-12-25T22:45:02.438908+08:00",
+      "checkedAt": "2026-12-25T23:45:02.821294+08:00",
       "status": "error"
     },
     {
@@ -1697,7 +1706,7 @@
       "id": "seed-directory-index",
       "family": "seed",
       "url": "https://seed.bytedance.com/en/blog",
-      "checkedAt": "2026-12-25T22:45:02.438908+08:00",
+      "checkedAt": "2026-12-25T23:45:02.821294+08:00",
       "status": "error"
     },
     {
@@ -1711,7 +1720,7 @@
       "id": "hunyuan-directory-hf",
       "family": "hunyuan",
       "url": "https://huggingface.co/api/models?author=tencent&sort=createdAt&direction=-1&limit=30",
-      "checkedAt": "2026-12-25T22:45:02.438908+08:00",
+      "checkedAt": "2026-12-25T23:45:02.821294+08:00",
       "status": "ok"
     },
     {
@@ -1725,14 +1734,14 @@
       "id": "mistral-directory-index",
       "family": "mistral",
       "url": "https://mistral.ai/news",
-      "checkedAt": "2026-12-25T22:45:02.438908+08:00",
+      "checkedAt": "2026-12-25T23:45:02.821294+08:00",
       "status": "error"
     },
     {
       "id": "llama-directory-index",
       "family": "llama",
       "url": "https://about.fb.com/?s=Muse",
-      "checkedAt": "2026-12-25T22:45:02.438908+08:00",
+      "checkedAt": "2026-12-25T23:45:02.821294+08:00",
       "status": "error"
     },
     {
@@ -2588,7 +2597,14 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4-FP8/raw/main/README.md",
       "checkedAt": "2026-12-25T20:15:02.875800+08:00",
       "status": "ok"
+    },
+    {
+      "id": "discovered-8f9cdeff005c",
+      "family": "hunyuan",
+      "url": "https://huggingface.co/tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8/raw/main/README.md",
+      "checkedAt": "2026-12-26T00:00:01.999815+08:00",
+      "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-25T22:45:02.438908+08:00"
+  "checkedAt": "2026-12-26T00:00:01.999815+08:00"
 }
