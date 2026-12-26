@@ -1568,7 +1568,7 @@
       "id": "minimax-source-80cba603e0",
       "family": "minimax",
       "url": "https://www.minimax.io/blog/m4",
-      "checkedAt": "2026-12-25T21:00:02.582944+08:00",
+      "checkedAt": "2026-12-26T09:15:01.935683+08:00",
       "status": "ok"
     },
     {
@@ -1624,7 +1624,7 @@
       "id": "hunyuan-source-18dbb86eee",
       "family": "hunyuan",
       "url": "https://huggingface.co/tencent/Hy4/raw/main/README.md",
-      "checkedAt": "2026-12-25T21:00:02.582944+08:00",
+      "checkedAt": "2026-12-26T09:15:01.935683+08:00",
       "status": "ok"
     },
     {
@@ -1708,7 +1708,7 @@
       "id": "minimax-directory-index",
       "family": "minimax",
       "url": "https://www.minimax.io/blog",
-      "checkedAt": "2026-12-25T21:00:02.582944+08:00",
+      "checkedAt": "2026-12-26T09:15:01.935683+08:00",
       "status": "ok"
     },
     {
@@ -2615,5 +2615,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-26T08:30:02.695319+08:00"
+  "checkedAt": "2026-12-26T09:15:01.935683+08:00"
 }
