@@ -1596,7 +1596,7 @@
       "id": "gemini-source-6825ae5281",
       "family": "gemini",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
-      "checkedAt": "2026-12-25T20:15:02.875800+08:00",
+      "checkedAt": "2026-12-26T08:30:02.695319+08:00",
       "status": "ok"
     },
     {
@@ -1652,7 +1652,7 @@
       "id": "aa",
       "family": "aa",
       "url": "https://artificialanalysis.ai/leaderboards/models",
-      "checkedAt": "2026-12-26T07:30:01.825140+08:00",
+      "checkedAt": "2026-12-26T08:30:02.695319+08:00",
       "status": "error"
     },
     {
@@ -1694,7 +1694,7 @@
       "id": "kimi-directory-index",
       "family": "kimi",
       "url": "https://www.kimi.com/blog",
-      "checkedAt": "2026-12-26T07:30:01.825140+08:00",
+      "checkedAt": "2026-12-26T08:30:02.695319+08:00",
       "status": "error"
     },
     {
@@ -1715,7 +1715,7 @@
       "id": "seed-directory-index",
       "family": "seed",
       "url": "https://seed.bytedance.com/en/blog",
-      "checkedAt": "2026-12-26T07:30:01.825140+08:00",
+      "checkedAt": "2026-12-26T08:30:02.695319+08:00",
       "status": "error"
     },
     {
@@ -1729,7 +1729,7 @@
       "id": "hunyuan-directory-hf",
       "family": "hunyuan",
       "url": "https://huggingface.co/api/models?author=tencent&sort=createdAt&direction=-1&limit=30",
-      "checkedAt": "2026-12-26T07:30:01.825140+08:00",
+      "checkedAt": "2026-12-26T08:30:02.695319+08:00",
       "status": "ok"
     },
     {
@@ -1743,14 +1743,14 @@
       "id": "mistral-directory-index",
       "family": "mistral",
       "url": "https://mistral.ai/news",
-      "checkedAt": "2026-12-26T07:30:01.825140+08:00",
+      "checkedAt": "2026-12-26T08:30:02.695319+08:00",
       "status": "error"
     },
     {
       "id": "llama-directory-index",
       "family": "llama",
       "url": "https://about.fb.com/?s=Muse",
-      "checkedAt": "2026-12-26T07:30:01.825140+08:00",
+      "checkedAt": "2026-12-26T08:30:02.695319+08:00",
       "status": "error"
     },
     {
@@ -2562,21 +2562,21 @@
       "id": "discovered-7c825765ca73",
       "family": "openai",
       "url": "https://openai.com/index/animating-worlds",
-      "checkedAt": "2026-12-25T20:15:02.875800+08:00",
+      "checkedAt": "2026-12-26T08:30:02.695319+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-ab5268381f74",
       "family": "glm",
       "url": "https://huggingface.co/zai-org/GLM-5.4-BF16/raw/main/README.md",
-      "checkedAt": "2026-12-25T20:15:02.875800+08:00",
+      "checkedAt": "2026-12-26T08:30:02.695319+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-f37387fc4366",
       "family": "glm",
       "url": "https://huggingface.co/zai-org/GLM-5.4/raw/main/README.md",
-      "checkedAt": "2026-12-25T20:15:02.875800+08:00",
+      "checkedAt": "2026-12-26T08:30:02.695319+08:00",
       "status": "ok"
     },
     {
@@ -2597,14 +2597,14 @@
       "id": "discovered-4fab33da7871",
       "family": "openai",
       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "checkedAt": "2026-12-25T20:15:02.875800+08:00",
+      "checkedAt": "2026-12-26T08:30:02.695319+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-2911a78339c5",
       "family": "glm",
       "url": "https://huggingface.co/zai-org/GLM-5.4-FP8/raw/main/README.md",
-      "checkedAt": "2026-12-25T20:15:02.875800+08:00",
+      "checkedAt": "2026-12-26T08:30:02.695319+08:00",
       "status": "ok"
     },
     {
@@ -2615,5 +2615,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-26T08:00:02.418288+08:00"
+  "checkedAt": "2026-12-26T08:30:02.695319+08:00"
 }
