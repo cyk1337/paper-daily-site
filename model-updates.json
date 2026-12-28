@@ -1603,7 +1603,7 @@
       "id": "gemini-source-be0aed2f51",
       "family": "gemini",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
-      "checkedAt": "2026-12-29T01:30:02.225976+08:00",
+      "checkedAt": "2026-12-29T02:45:02.560260+08:00",
       "status": "error"
     },
     {
@@ -2583,14 +2583,14 @@
       "id": "discovered-259116266d55",
       "family": "hunyuan",
       "url": "https://huggingface.co/tencent/Hy4.1-flash-INT4/raw/main/README.md",
-      "checkedAt": "2026-12-28T14:30:02.435295+08:00",
+      "checkedAt": "2026-12-29T02:45:02.560260+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-9aeeacc35ce4",
       "family": "hunyuan",
       "url": "https://huggingface.co/tencent/Hy4.1-flash/raw/main/README.md",
-      "checkedAt": "2026-12-28T14:30:02.435295+08:00",
+      "checkedAt": "2026-12-29T02:45:02.560260+08:00",
       "status": "ok"
     },
     {
@@ -2615,5 +2615,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-29T02:15:02.625635+08:00"
+  "checkedAt": "2026-12-29T02:45:02.560260+08:00"
 }
