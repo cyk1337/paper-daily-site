@@ -1596,7 +1596,7 @@
       "id": "gemini-source-6825ae5281",
       "family": "gemini",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
-      "checkedAt": "2026-12-28T11:30:02.091061+08:00",
+      "checkedAt": "2026-12-28T23:45:01.924838+08:00",
       "status": "ok"
     },
     {
@@ -2615,5 +2615,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-28T23:15:02.741041+08:00"
+  "checkedAt": "2026-12-28T23:45:01.924838+08:00"
 }
