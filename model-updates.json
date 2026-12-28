@@ -1603,8 +1603,8 @@
       "id": "gemini-source-be0aed2f51",
       "family": "gemini",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
-      "checkedAt": "2026-12-29T02:45:02.560260+08:00",
-      "status": "error"
+      "checkedAt": "2026-12-29T03:45:02.814026+08:00",
+      "status": "ok"
     },
     {
       "id": "grok-source-39b901174b",
@@ -2615,5 +2615,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-29T03:30:02.737766+08:00"
+  "checkedAt": "2026-12-29T03:45:02.814026+08:00"
 }
