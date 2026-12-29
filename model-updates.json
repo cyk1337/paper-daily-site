@@ -2587,14 +2587,14 @@
       "id": "discovered-ab5268381f74",
       "family": "glm",
       "url": "https://huggingface.co/zai-org/GLM-5.4-BF16/raw/main/README.md",
-      "checkedAt": "2026-12-28T21:15:01.875922+08:00",
+      "checkedAt": "2026-12-29T09:15:02.474455+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-f37387fc4366",
       "family": "glm",
       "url": "https://huggingface.co/zai-org/GLM-5.4/raw/main/README.md",
-      "checkedAt": "2026-12-28T21:15:01.875922+08:00",
+      "checkedAt": "2026-12-29T09:15:02.474455+08:00",
       "status": "ok"
     },
     {
@@ -2615,14 +2615,14 @@
       "id": "discovered-4fab33da7871",
       "family": "openai",
       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "checkedAt": "2026-12-28T21:15:01.875922+08:00",
+      "checkedAt": "2026-12-29T09:15:02.474455+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-2911a78339c5",
       "family": "glm",
       "url": "https://huggingface.co/zai-org/GLM-5.4-FP8/raw/main/README.md",
-      "checkedAt": "2026-12-28T21:15:01.875922+08:00",
+      "checkedAt": "2026-12-29T09:15:02.474455+08:00",
       "status": "ok"
     },
     {
@@ -2640,5 +2640,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-29T08:45:02.723015+08:00"
+  "checkedAt": "2026-12-29T09:15:02.474455+08:00"
 }
