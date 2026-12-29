@@ -2610,14 +2610,14 @@
       "id": "discovered-259116266d55",
       "family": "hunyuan",
       "url": "https://huggingface.co/tencent/Hy4.1-flash-INT4/raw/main/README.md",
-      "checkedAt": "2026-12-29T02:45:02.560260+08:00",
+      "checkedAt": "2026-12-29T15:00:02.443690+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-9aeeacc35ce4",
       "family": "hunyuan",
       "url": "https://huggingface.co/tencent/Hy4.1-flash/raw/main/README.md",
-      "checkedAt": "2026-12-29T02:45:02.560260+08:00",
+      "checkedAt": "2026-12-29T15:00:02.443690+08:00",
       "status": "ok"
     },
     {
@@ -2656,5 +2656,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-29T14:00:02.529676+08:00"
+  "checkedAt": "2026-12-29T15:00:02.443690+08:00"
 }
