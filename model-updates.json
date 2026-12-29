@@ -1530,6 +1530,15 @@
       "detectedAt": "2026-12-29T07:00:02.585250+08:00",
       "kind": "new",
       "status": "reading-queued"
+    },
+    {
+      "id": "ba51c3a9db0050f2cd45",
+      "family": "gemini",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "detectedAt": "2026-12-29T09:30:02.773036+08:00",
+      "kind": "new",
+      "status": "reading-queued"
     }
   ],
   "checks": [
@@ -1586,7 +1595,7 @@
       "id": "minimax-source-80cba603e0",
       "family": "minimax",
       "url": "https://www.minimax.io/blog/m4",
-      "checkedAt": "2026-12-28T21:45:02.407282+08:00",
+      "checkedAt": "2026-12-29T09:45:02.597445+08:00",
       "status": "ok"
     },
     {
@@ -1642,7 +1651,7 @@
       "id": "hunyuan-source-18dbb86eee",
       "family": "hunyuan",
       "url": "https://huggingface.co/tencent/Hy4/raw/main/README.md",
-      "checkedAt": "2026-12-28T21:45:02.407282+08:00",
+      "checkedAt": "2026-12-29T09:45:02.597445+08:00",
       "status": "ok"
     },
     {
@@ -1670,7 +1679,7 @@
       "id": "aa",
       "family": "aa",
       "url": "https://artificialanalysis.ai/leaderboards/models",
-      "checkedAt": "2026-12-29T08:15:02.599843+08:00",
+      "checkedAt": "2026-12-29T09:30:02.773036+08:00",
       "status": "error"
     },
     {
@@ -1691,7 +1700,7 @@
       "id": "gemini-directory-feed",
       "family": "gemini",
       "url": "https://blog.google/technology/ai/rss/",
-      "checkedAt": "2026-12-29T08:30:02.459442+08:00",
+      "checkedAt": "2026-12-29T09:30:02.773036+08:00",
       "status": "ok"
     },
     {
@@ -1712,7 +1721,7 @@
       "id": "kimi-directory-index",
       "family": "kimi",
       "url": "https://www.kimi.com/blog",
-      "checkedAt": "2026-12-29T08:15:02.599843+08:00",
+      "checkedAt": "2026-12-29T09:30:02.773036+08:00",
       "status": "error"
     },
     {
@@ -1726,14 +1735,14 @@
       "id": "minimax-directory-index",
       "family": "minimax",
       "url": "https://www.minimax.io/blog",
-      "checkedAt": "2026-12-28T21:45:02.407282+08:00",
+      "checkedAt": "2026-12-29T09:45:02.597445+08:00",
       "status": "ok"
     },
     {
       "id": "seed-directory-index",
       "family": "seed",
       "url": "https://seed.bytedance.com/en/blog",
-      "checkedAt": "2026-12-29T08:15:02.599843+08:00",
+      "checkedAt": "2026-12-29T09:30:02.773036+08:00",
       "status": "error"
     },
     {
@@ -1747,7 +1756,7 @@
       "id": "hunyuan-directory-hf",
       "family": "hunyuan",
       "url": "https://huggingface.co/api/models?author=tencent&sort=createdAt&direction=-1&limit=30",
-      "checkedAt": "2026-12-29T08:15:02.599843+08:00",
+      "checkedAt": "2026-12-29T09:30:02.773036+08:00",
       "status": "ok"
     },
     {
@@ -1761,14 +1770,14 @@
       "id": "mistral-directory-index",
       "family": "mistral",
       "url": "https://mistral.ai/news",
-      "checkedAt": "2026-12-29T08:15:02.599843+08:00",
+      "checkedAt": "2026-12-29T09:30:02.773036+08:00",
       "status": "error"
     },
     {
       "id": "llama-directory-index",
       "family": "llama",
       "url": "https://about.fb.com/?s=Muse",
-      "checkedAt": "2026-12-29T08:15:02.599843+08:00",
+      "checkedAt": "2026-12-29T09:30:02.773036+08:00",
       "status": "error"
     },
     {
@@ -2638,7 +2647,14 @@
       "url": "https://reflection.ai/blog/beam-inference-efficiency",
       "checkedAt": "2026-12-29T07:15:02.367283+08:00",
       "status": "ok"
+    },
+    {
+      "id": "discovered-bb655b0433d7",
+      "family": "gemini",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "checkedAt": "2026-12-29T09:45:02.597445+08:00",
+      "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-29T09:15:02.474455+08:00"
+  "checkedAt": "2026-12-29T09:45:02.597445+08:00"
 }
