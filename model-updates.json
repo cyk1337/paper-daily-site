@@ -1595,8 +1595,8 @@
       "id": "minimax-source-80cba603e0",
       "family": "minimax",
       "url": "https://www.minimax.io/blog/m4",
-      "checkedAt": "2026-12-29T21:45:02.840642+08:00",
-      "status": "error"
+      "checkedAt": "2026-12-29T23:00:02.277302+08:00",
+      "status": "ok"
     },
     {
       "id": "seed-source-3dca707bb3",
@@ -2656,5 +2656,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-29T22:00:02.659365+08:00"
+  "checkedAt": "2026-12-29T23:00:02.277302+08:00"
 }
