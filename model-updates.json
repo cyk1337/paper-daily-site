@@ -1539,6 +1539,15 @@
       "detectedAt": "2026-12-29T09:30:02.773036+08:00",
       "kind": "new",
       "status": "reading-queued"
+    },
+    {
+      "id": "88d6b4b64d8acd9a3db5",
+      "family": "hunyuan",
+      "title": "raw",
+      "url": "https://huggingface.co/tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8/raw/main/README.md",
+      "detectedAt": "2026-12-30T01:00:02.734540+08:00",
+      "kind": "changed",
+      "status": "reading-queued"
     }
   ],
   "checks": [
@@ -1623,8 +1632,8 @@
       "id": "gemini-source-6825ae5281",
       "family": "gemini",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
-      "checkedAt": "2026-12-29T23:45:02.546582+08:00",
-      "status": "error"
+      "checkedAt": "2026-12-30T01:00:02.734540+08:00",
+      "status": "ok"
     },
     {
       "id": "gemini-source-be0aed2f51",
@@ -2638,7 +2647,7 @@
       "id": "discovered-8f9cdeff005c",
       "family": "hunyuan",
       "url": "https://huggingface.co/tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8/raw/main/README.md",
-      "checkedAt": "2026-12-29T12:45:02.506823+08:00",
+      "checkedAt": "2026-12-30T01:00:02.734540+08:00",
       "status": "ok"
     },
     {
@@ -2656,5 +2665,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-30T00:30:02.121714+08:00"
+  "checkedAt": "2026-12-30T01:00:02.734540+08:00"
 }
