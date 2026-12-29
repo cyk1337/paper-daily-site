@@ -2645,7 +2645,7 @@
       "id": "discovered-451688f914a0",
       "family": "reflection",
       "url": "https://reflection.ai/blog/beam-inference-efficiency",
-      "checkedAt": "2026-12-29T07:15:02.367283+08:00",
+      "checkedAt": "2026-12-29T19:30:02.547985+08:00",
       "status": "ok"
     },
     {
@@ -2656,5 +2656,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-29T19:15:02.255327+08:00"
+  "checkedAt": "2026-12-29T19:30:02.547985+08:00"
 }
