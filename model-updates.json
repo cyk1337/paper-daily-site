@@ -1679,7 +1679,7 @@
       "id": "aa",
       "family": "aa",
       "url": "https://artificialanalysis.ai/leaderboards/models",
-      "checkedAt": "2026-12-29T11:45:02.481850+08:00",
+      "checkedAt": "2026-12-29T12:45:02.506823+08:00",
       "status": "error"
     },
     {
@@ -1721,7 +1721,7 @@
       "id": "kimi-directory-index",
       "family": "kimi",
       "url": "https://www.kimi.com/blog",
-      "checkedAt": "2026-12-29T11:45:02.481850+08:00",
+      "checkedAt": "2026-12-29T12:45:02.506823+08:00",
       "status": "error"
     },
     {
@@ -1742,7 +1742,7 @@
       "id": "seed-directory-index",
       "family": "seed",
       "url": "https://seed.bytedance.com/en/blog",
-      "checkedAt": "2026-12-29T11:45:02.481850+08:00",
+      "checkedAt": "2026-12-29T12:45:02.506823+08:00",
       "status": "error"
     },
     {
@@ -1756,7 +1756,7 @@
       "id": "hunyuan-directory-hf",
       "family": "hunyuan",
       "url": "https://huggingface.co/api/models?author=tencent&sort=createdAt&direction=-1&limit=30",
-      "checkedAt": "2026-12-29T11:45:02.481850+08:00",
+      "checkedAt": "2026-12-29T12:45:02.506823+08:00",
       "status": "ok"
     },
     {
@@ -1770,14 +1770,14 @@
       "id": "mistral-directory-index",
       "family": "mistral",
       "url": "https://mistral.ai/news",
-      "checkedAt": "2026-12-29T11:45:02.481850+08:00",
+      "checkedAt": "2026-12-29T12:45:02.506823+08:00",
       "status": "error"
     },
     {
       "id": "llama-directory-index",
       "family": "llama",
       "url": "https://about.fb.com/?s=Muse",
-      "checkedAt": "2026-12-29T11:45:02.481850+08:00",
+      "checkedAt": "2026-12-29T12:45:02.506823+08:00",
       "status": "error"
     },
     {
@@ -2638,7 +2638,7 @@
       "id": "discovered-8f9cdeff005c",
       "family": "hunyuan",
       "url": "https://huggingface.co/tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8/raw/main/README.md",
-      "checkedAt": "2026-12-29T00:30:02.502155+08:00",
+      "checkedAt": "2026-12-29T12:45:02.506823+08:00",
       "status": "ok"
     },
     {
@@ -2656,5 +2656,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-29T11:45:02.481850+08:00"
+  "checkedAt": "2026-12-29T12:45:02.506823+08:00"
 }
