@@ -1548,6 +1548,15 @@
       "detectedAt": "2026-12-30T01:00:02.734540+08:00",
       "kind": "changed",
       "status": "reading-queued"
+    },
+    {
+      "id": "67c7251499ced6218340",
+      "family": "reflection",
+      "title": "Pretraining Beam 2.0",
+      "url": "https://reflection.ai/blog/pretraining-beam2",
+      "detectedAt": "2026-12-30T05:30:02.825289+08:00",
+      "kind": "changed",
+      "status": "reading-queued"
     }
   ],
   "checks": [
@@ -1863,7 +1872,7 @@
       "id": "reflection-source-943ea335ab",
       "family": "reflection",
       "url": "https://reflection.ai/blog/pretraining-beam2",
-      "checkedAt": "2026-12-29T17:15:02.808833+08:00",
+      "checkedAt": "2026-12-30T05:30:02.825289+08:00",
       "status": "ok"
     },
     {
@@ -2665,5 +2674,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-30T05:00:02.464175+08:00"
+  "checkedAt": "2026-12-30T05:30:02.825289+08:00"
 }
