@@ -1595,8 +1595,8 @@
       "id": "minimax-source-80cba603e0",
       "family": "minimax",
       "url": "https://www.minimax.io/blog/m4",
-      "checkedAt": "2026-12-29T09:45:02.597445+08:00",
-      "status": "ok"
+      "checkedAt": "2026-12-29T21:45:02.840642+08:00",
+      "status": "error"
     },
     {
       "id": "seed-source-3dca707bb3",
@@ -1651,7 +1651,7 @@
       "id": "hunyuan-source-18dbb86eee",
       "family": "hunyuan",
       "url": "https://huggingface.co/tencent/Hy4/raw/main/README.md",
-      "checkedAt": "2026-12-29T09:45:02.597445+08:00",
+      "checkedAt": "2026-12-29T21:45:02.840642+08:00",
       "status": "ok"
     },
     {
@@ -1700,7 +1700,7 @@
       "id": "gemini-directory-feed",
       "family": "gemini",
       "url": "https://blog.google/technology/ai/rss/",
-      "checkedAt": "2026-12-29T09:30:02.773036+08:00",
+      "checkedAt": "2026-12-29T21:45:02.840642+08:00",
       "status": "ok"
     },
     {
@@ -1735,7 +1735,7 @@
       "id": "minimax-directory-index",
       "family": "minimax",
       "url": "https://www.minimax.io/blog",
-      "checkedAt": "2026-12-29T09:45:02.597445+08:00",
+      "checkedAt": "2026-12-29T21:45:02.840642+08:00",
       "status": "ok"
     },
     {
@@ -2652,9 +2652,9 @@
       "id": "discovered-bb655b0433d7",
       "family": "gemini",
       "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-      "checkedAt": "2026-12-29T09:45:02.597445+08:00",
+      "checkedAt": "2026-12-29T21:45:02.840642+08:00",
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-29T21:30:02.485362+08:00"
+  "checkedAt": "2026-12-29T21:45:02.840642+08:00"
 }
