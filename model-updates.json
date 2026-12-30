@@ -1640,8 +1640,8 @@
       "id": "minimax-source-80cba603e0",
       "family": "minimax",
       "url": "https://www.minimax.io/blog/m4",
-      "checkedAt": "2026-12-29T23:00:02.277302+08:00",
-      "status": "ok"
+      "checkedAt": "2026-12-30T11:49:12.722066+08:00",
+      "status": "error"
     },
     {
       "id": "seed-source-3dca707bb3",
@@ -1724,7 +1724,7 @@
       "id": "aa",
       "family": "aa",
       "url": "https://artificialanalysis.ai/leaderboards/models",
-      "checkedAt": "2026-12-30T10:26:23.614980+08:00",
+      "checkedAt": "2026-12-30T11:49:12.722066+08:00",
       "status": "error"
     },
     {
@@ -1766,7 +1766,7 @@
       "id": "kimi-directory-index",
       "family": "kimi",
       "url": "https://www.kimi.com/blog",
-      "checkedAt": "2026-12-30T10:26:23.614980+08:00",
+      "checkedAt": "2026-12-30T11:49:12.722066+08:00",
       "status": "error"
     },
     {
@@ -1787,7 +1787,7 @@
       "id": "seed-directory-index",
       "family": "seed",
       "url": "https://seed.bytedance.com/en/blog",
-      "checkedAt": "2026-12-30T10:26:23.614980+08:00",
+      "checkedAt": "2026-12-30T11:49:12.722066+08:00",
       "status": "error"
     },
     {
@@ -1801,7 +1801,7 @@
       "id": "hunyuan-directory-hf",
       "family": "hunyuan",
       "url": "https://huggingface.co/api/models?author=tencent&sort=createdAt&direction=-1&limit=30",
-      "checkedAt": "2026-12-30T10:26:23.614980+08:00",
+      "checkedAt": "2026-12-30T11:49:12.722066+08:00",
       "status": "ok"
     },
     {
@@ -1815,21 +1815,21 @@
       "id": "mistral-directory-index",
       "family": "mistral",
       "url": "https://mistral.ai/news",
-      "checkedAt": "2026-12-30T10:26:23.614980+08:00",
+      "checkedAt": "2026-12-30T11:49:12.722066+08:00",
       "status": "error"
     },
     {
       "id": "llama-directory-index",
       "family": "llama",
       "url": "https://about.fb.com/?s=Muse",
-      "checkedAt": "2026-12-30T10:26:23.614980+08:00",
+      "checkedAt": "2026-12-30T11:49:12.722066+08:00",
       "status": "error"
     },
     {
       "id": "seed-directory-hf",
       "family": "seed",
       "url": "https://huggingface.co/api/models?author=ByteDance-Seed&sort=createdAt&direction=-1&limit=30",
-      "checkedAt": "2026-12-29T23:30:03.401817+08:00",
+      "checkedAt": "2026-12-30T11:49:12.722066+08:00",
       "status": "ok"
     },
     {
@@ -2711,8 +2711,8 @@
       "id": "discovered-3a38614c1e11",
       "family": "gemini",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-      "checkedAt": "2026-12-30T10:26:23.614980+08:00",
-      "status": "error"
+      "checkedAt": "2026-12-30T11:49:12.722066+08:00",
+      "status": "ok"
     },
     {
       "id": "discovered-97d304e6eb4c",
@@ -2722,5 +2722,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-30T10:30:02.581017+08:00"
+  "checkedAt": "2026-12-30T11:49:12.722066+08:00"
 }
