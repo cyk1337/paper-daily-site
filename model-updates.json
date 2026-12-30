@@ -1575,6 +1575,15 @@
       "detectedAt": "2026-12-30T10:00:02.293365+08:00",
       "kind": "new",
       "status": "reading-queued"
+    },
+    {
+      "id": "0e011e1245ea6628fedd",
+      "family": "hunyuan",
+      "title": "For RTX 5090 / 5090 D (32 GB) real-time 720p (--profile recavsr720; 5090 D auto-selects 5090d schedule + nvenc):",
+      "url": "https://huggingface.co/tencent/Joi-C1-Avatar/raw/main/README.md",
+      "detectedAt": "2026-12-30T10:26:23.614980+08:00",
+      "kind": "new",
+      "status": "reading-queued"
     }
   ],
   "checks": [
@@ -1715,7 +1724,7 @@
       "id": "aa",
       "family": "aa",
       "url": "https://artificialanalysis.ai/leaderboards/models",
-      "checkedAt": "2026-12-30T09:15:02.780563+08:00",
+      "checkedAt": "2026-12-30T10:26:23.614980+08:00",
       "status": "error"
     },
     {
@@ -1757,7 +1766,7 @@
       "id": "kimi-directory-index",
       "family": "kimi",
       "url": "https://www.kimi.com/blog",
-      "checkedAt": "2026-12-30T09:15:02.780563+08:00",
+      "checkedAt": "2026-12-30T10:26:23.614980+08:00",
       "status": "error"
     },
     {
@@ -1778,7 +1787,7 @@
       "id": "seed-directory-index",
       "family": "seed",
       "url": "https://seed.bytedance.com/en/blog",
-      "checkedAt": "2026-12-30T09:15:02.780563+08:00",
+      "checkedAt": "2026-12-30T10:26:23.614980+08:00",
       "status": "error"
     },
     {
@@ -1792,7 +1801,7 @@
       "id": "hunyuan-directory-hf",
       "family": "hunyuan",
       "url": "https://huggingface.co/api/models?author=tencent&sort=createdAt&direction=-1&limit=30",
-      "checkedAt": "2026-12-30T09:15:02.780563+08:00",
+      "checkedAt": "2026-12-30T10:26:23.614980+08:00",
       "status": "ok"
     },
     {
@@ -1806,14 +1815,14 @@
       "id": "mistral-directory-index",
       "family": "mistral",
       "url": "https://mistral.ai/news",
-      "checkedAt": "2026-12-30T09:15:02.780563+08:00",
+      "checkedAt": "2026-12-30T10:26:23.614980+08:00",
       "status": "error"
     },
     {
       "id": "llama-directory-index",
       "family": "llama",
       "url": "https://about.fb.com/?s=Muse",
-      "checkedAt": "2026-12-30T09:15:02.780563+08:00",
+      "checkedAt": "2026-12-30T10:26:23.614980+08:00",
       "status": "error"
     },
     {
@@ -2690,7 +2699,28 @@
       "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
       "checkedAt": "2026-12-30T10:00:02.293365+08:00",
       "status": "ok"
+    },
+    {
+      "id": "discovered-2270658696fa",
+      "family": "gemini",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "checkedAt": "2026-12-30T10:26:23.614980+08:00",
+      "status": "ok"
+    },
+    {
+      "id": "discovered-3a38614c1e11",
+      "family": "gemini",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "checkedAt": "2026-12-30T10:26:23.614980+08:00",
+      "status": "error"
+    },
+    {
+      "id": "discovered-97d304e6eb4c",
+      "family": "hunyuan",
+      "url": "https://huggingface.co/tencent/Joi-C1-Avatar/raw/main/README.md",
+      "checkedAt": "2026-12-30T10:30:02.581017+08:00",
+      "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-30T10:00:02.293365+08:00"
+  "checkedAt": "2026-12-30T10:30:02.581017+08:00"
 }
