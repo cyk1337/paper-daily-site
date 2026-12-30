@@ -2729,7 +2729,14 @@
       "url": "https://huggingface.co/tencent/Joi-C1-Avatar/raw/main/README.md",
       "checkedAt": "2026-12-30T10:30:02.581017+08:00",
       "status": "ok"
+    },
+    {
+      "id": "discovered-05f16bb220d1",
+      "family": "qwen",
+      "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+      "checkedAt": "2026-12-30T21:15:01.895879+08:00",
+      "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-30T21:00:02.601561+08:00"
+  "checkedAt": "2026-12-30T21:15:01.895879+08:00"
 }
