@@ -2692,7 +2692,7 @@
       "id": "discovered-8f9cdeff005c",
       "family": "hunyuan",
       "url": "https://huggingface.co/tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8/raw/main/README.md",
-      "checkedAt": "2026-12-30T13:00:02.756063+08:00",
+      "checkedAt": "2026-12-31T01:15:02.119342+08:00",
       "status": "ok"
     },
     {
@@ -2738,5 +2738,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-31T00:30:02.412439+08:00"
+  "checkedAt": "2026-12-31T01:15:02.119342+08:00"
 }
