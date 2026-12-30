@@ -1649,7 +1649,7 @@
       "id": "minimax-source-80cba603e0",
       "family": "minimax",
       "url": "https://www.minimax.io/blog/m4",
-      "checkedAt": "2026-12-30T14:00:02.762654+08:00",
+      "checkedAt": "2026-12-31T02:15:02.262995+08:00",
       "status": "ok"
     },
     {
@@ -2738,5 +2738,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-31T01:45:02.707170+08:00"
+  "checkedAt": "2026-12-31T02:15:02.262995+08:00"
 }
