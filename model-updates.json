@@ -1557,6 +1557,24 @@
       "detectedAt": "2026-12-30T05:30:02.825289+08:00",
       "kind": "changed",
       "status": "reading-queued"
+    },
+    {
+      "id": "d77859f9bf5785c70e88",
+      "family": "gemini",
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "detectedAt": "2026-12-30T10:00:02.293365+08:00",
+      "kind": "new",
+      "status": "reading-queued"
+    },
+    {
+      "id": "fd1ae7916dc05e27b562",
+      "family": "gemini",
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "detectedAt": "2026-12-30T10:00:02.293365+08:00",
+      "kind": "new",
+      "status": "reading-queued"
     }
   ],
   "checks": [
@@ -1669,7 +1687,7 @@
       "id": "hunyuan-source-18dbb86eee",
       "family": "hunyuan",
       "url": "https://huggingface.co/tencent/Hy4/raw/main/README.md",
-      "checkedAt": "2026-12-29T21:45:02.840642+08:00",
+      "checkedAt": "2026-12-30T10:00:02.293365+08:00",
       "status": "ok"
     },
     {
@@ -1718,7 +1736,7 @@
       "id": "gemini-directory-feed",
       "family": "gemini",
       "url": "https://blog.google/technology/ai/rss/",
-      "checkedAt": "2026-12-29T21:45:02.840642+08:00",
+      "checkedAt": "2026-12-30T10:00:02.293365+08:00",
       "status": "ok"
     },
     {
@@ -1753,7 +1771,7 @@
       "id": "minimax-directory-index",
       "family": "minimax",
       "url": "https://www.minimax.io/blog",
-      "checkedAt": "2026-12-29T21:45:02.840642+08:00",
+      "checkedAt": "2026-12-30T10:00:02.293365+08:00",
       "status": "ok"
     },
     {
@@ -2670,9 +2688,9 @@
       "id": "discovered-bb655b0433d7",
       "family": "gemini",
       "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-      "checkedAt": "2026-12-29T21:45:02.840642+08:00",
+      "checkedAt": "2026-12-30T10:00:02.293365+08:00",
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-30T09:45:02.046713+08:00"
+  "checkedAt": "2026-12-30T10:00:02.293365+08:00"
 }
