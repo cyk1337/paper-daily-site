@@ -2713,7 +2713,7 @@
       "id": "discovered-2270658696fa",
       "family": "gemini",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-      "checkedAt": "2026-12-30T10:26:23.614980+08:00",
+      "checkedAt": "2026-12-30T22:30:02.462891+08:00",
       "status": "ok"
     },
     {
@@ -2727,7 +2727,7 @@
       "id": "discovered-97d304e6eb4c",
       "family": "hunyuan",
       "url": "https://huggingface.co/tencent/Joi-C1-Avatar/raw/main/README.md",
-      "checkedAt": "2026-12-30T10:30:02.581017+08:00",
+      "checkedAt": "2026-12-30T22:45:02.670378+08:00",
       "status": "ok"
     },
     {
@@ -2738,5 +2738,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-30T22:00:02.656364+08:00"
+  "checkedAt": "2026-12-30T22:45:02.670378+08:00"
 }
