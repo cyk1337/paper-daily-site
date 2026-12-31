@@ -1677,14 +1677,14 @@
       "id": "gemini-source-6825ae5281",
       "family": "gemini",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
-      "checkedAt": "2026-12-30T17:24:13.898366+08:00",
+      "checkedAt": "2026-12-31T05:30:02.263845+08:00",
       "status": "ok"
     },
     {
       "id": "gemini-source-be0aed2f51",
       "family": "gemini",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
-      "checkedAt": "2026-12-30T17:24:13.898366+08:00",
+      "checkedAt": "2026-12-31T05:30:02.263845+08:00",
       "status": "ok"
     },
     {
@@ -1733,7 +1733,7 @@
       "id": "aa",
       "family": "aa",
       "url": "https://artificialanalysis.ai/leaderboards/models",
-      "checkedAt": "2026-12-31T02:45:02.711093+08:00",
+      "checkedAt": "2026-12-31T07:00:02.457831+08:00",
       "status": "error"
     },
     {
@@ -1775,7 +1775,7 @@
       "id": "kimi-directory-index",
       "family": "kimi",
       "url": "https://www.kimi.com/blog",
-      "checkedAt": "2026-12-31T02:45:02.711093+08:00",
+      "checkedAt": "2026-12-31T07:00:02.457831+08:00",
       "status": "error"
     },
     {
@@ -1796,7 +1796,7 @@
       "id": "seed-directory-index",
       "family": "seed",
       "url": "https://seed.bytedance.com/en/blog",
-      "checkedAt": "2026-12-31T02:45:02.711093+08:00",
+      "checkedAt": "2026-12-31T07:00:02.457831+08:00",
       "status": "error"
     },
     {
@@ -1810,7 +1810,7 @@
       "id": "hunyuan-directory-hf",
       "family": "hunyuan",
       "url": "https://huggingface.co/api/models?author=tencent&sort=createdAt&direction=-1&limit=30",
-      "checkedAt": "2026-12-31T02:45:02.711093+08:00",
+      "checkedAt": "2026-12-31T07:00:02.457831+08:00",
       "status": "ok"
     },
     {
@@ -1824,14 +1824,14 @@
       "id": "mistral-directory-index",
       "family": "mistral",
       "url": "https://mistral.ai/news",
-      "checkedAt": "2026-12-31T02:45:02.711093+08:00",
+      "checkedAt": "2026-12-31T07:00:02.457831+08:00",
       "status": "error"
     },
     {
       "id": "llama-directory-index",
       "family": "llama",
       "url": "https://about.fb.com/?s=Muse",
-      "checkedAt": "2026-12-31T02:45:02.711093+08:00",
+      "checkedAt": "2026-12-31T07:00:02.457831+08:00",
       "status": "error"
     },
     {
@@ -1859,7 +1859,7 @@
       "id": "reflection-directory-index",
       "family": "reflection",
       "url": "https://reflection.ai/blog",
-      "checkedAt": "2026-12-30T19:15:02.714571+08:00",
+      "checkedAt": "2026-12-31T07:30:02.042363+08:00",
       "status": "ok"
     },
     {
@@ -1908,7 +1908,7 @@
       "id": "reflection-source-943ea335ab",
       "family": "reflection",
       "url": "https://reflection.ai/blog/pretraining-beam2",
-      "checkedAt": "2026-12-30T17:31:42.360882+08:00",
+      "checkedAt": "2026-12-31T05:45:02.192601+08:00",
       "status": "ok"
     },
     {
@@ -2664,14 +2664,14 @@
       "id": "discovered-259116266d55",
       "family": "hunyuan",
       "url": "https://huggingface.co/tencent/Hy4.1-flash-INT4/raw/main/README.md",
-      "checkedAt": "2026-12-30T15:30:02.076882+08:00",
+      "checkedAt": "2026-12-31T03:30:02.866934+08:00",
       "status": "ok"
     },
     {
       "id": "discovered-9aeeacc35ce4",
       "family": "hunyuan",
       "url": "https://huggingface.co/tencent/Hy4.1-flash/raw/main/README.md",
-      "checkedAt": "2026-12-30T15:30:02.076882+08:00",
+      "checkedAt": "2026-12-31T03:30:02.866934+08:00",
       "status": "ok"
     },
     {
@@ -2738,5 +2738,5 @@
       "status": "ok"
     }
   ],
-  "checkedAt": "2026-12-31T02:45:02.711093+08:00"
+  "checkedAt": "2026-12-31T07:30:02.042363+08:00"
 }
